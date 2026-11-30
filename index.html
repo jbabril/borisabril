@@ -1,0 +1,2932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J. Boris Abril C., PhD | Senior Civil Engineer | River Hydraulics & Morphology | Water Resources</title>
+	
+	<meta name="description"
+	content="International consultant with 30+ years of experience specializing in river hydraulics & morphology, hydrology, water resources engineering, computational hydroscience, flood modelling & risk assessment.">
+
+	<meta name="keywords"
+	content="hydraulic engineering, river hydraulics, flood modelling, hydrology, fluvial morphology, 1D/2D 3D CFD modelling">
+    
+	<meta name="robots" content="index, follow">
+
+	<meta property="og:type" content="website">
+
+	<meta property="og:title"
+	content="J. Boris Abril | Senior Civil Engineer">
+
+	<meta property="og:description"
+	content="International consultant in river hydraulics,
+	water resources, flood modelling and computational hydroscience.">
+
+	<script type="application/ld+json">
+	{
+	  "@context": "https://schema.org",
+	  "@type": "Person",
+	  "name": "J. Boris Abril",
+	  "jobTitle": "Senior Civil Engineer",
+	  "description": "International consultant specializing
+	  in river hydraulics, hydrology and flood modelling.",
+	  "alumniOf": {
+		"@type": "CollegeOrUniversity",
+		"name": "University of Birmingham"
+	  },
+	  "knowsAbout": [
+		"River Hydraulics",
+		"Fluvial Morphology",
+		"Hydrology",
+		"Flood Risk Modelling",
+		"Computational Fluid Dynamics",
+		"Water Resources Engineering"
+	  ],
+	  "url": "https://borisabril.com/"
+	}
+	</script>
+
+	<meta property="og:image"
+	content="https://borisabril.jb-abril.workers.dev/assets/images/BA.jpg">
+
+	<meta property="og:url"
+	content="https://borisabril.jb-abril.workers.dev/">
+	
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Animate.css for additional animations -->
+    <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+	<!-- Google Translate Script -->
+	<script type="text/javascript">
+		function googleTranslateElementInit() {
+			new google.translate.TranslateElement({
+			pageLanguage: 'en',
+			includedLanguages: 'es,fr,de,en', // Languages you want to support
+			layout: google.translate.TranslateElement.InlineLayout.HORIZONTAL,
+			autoDisplay: false, // Disable auto-display (show only when user clicks)
+			autoSelectInTranslation: true
+			}, 'google_translate_element');
+		}
+	</script>
+
+    <style>
+        :root {
+            --primary-color: #0d2e5c;
+            --secondary-color: #1a5f7a;
+            --accent-color: #128bdc;
+            --text-dark: #2c3e50;
+            --text-light: #6c757d;
+            --bg-light: #f8f9fa;
+            --white: #ffffff;
+            --shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+			-webkit-user-select: none;
+			-moz-user-select: none;
+			-ms-user-select: none;
+			user-select: none;
+        }
+
+		/* Example: Change dropdown background color */
+		.goog-te-gadget-simple {
+			background-color: #f0f0f0 !important;
+			border: none !important;
+			padding: 8px 12px !important;
+			border-radius: 4px !important;
+		}
+ 
+		/* Change language option text color */
+		.goog-te-menu-value span {
+			color: #333 !important;
+		}
+
+        /* Navigation */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            padding: 1rem 5%;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            word-break: break-all;
+			width: auto;
+       }
+
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .logo i {
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+            word-break: break-word;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-color);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 8rem 5%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%23ffffff" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96"></path></svg>');
+            background-size: cover;
+        }
+
+        .hero-content {
+            text-align: center;
+            color: var(--white);
+            max-width: 900px;
+            position: relative;
+            z-index: 1;
+            /* mobile safeguard */
+            overflow-x: auto;               /* scroll horizontally if needed */
+        }
+
+        .hero-badge {
+            /* keep the original look on desktop
+            display: inline-block;
+            background: rgba(255,255,255,0.1);*/
+            backdrop-filter: blur(10px);
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+			height:4.5rem;
+            /*
+            width: 48rem
+            mobile tweak – max‑width prevents it from stretching past
+               the hero‑content width on narrow screens */
+            max-width: 100%;              /* will never be wider than its container */
+        }
+
+        .hero h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .btn-primary {
+            background: var(--white);
+            color: var(--primary-color);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255,255,255,0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--white);
+            color: var(--white);
+        }
+
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.1);
+            transform: translateY(-3px);
+        }
+
+        /* Stats Section */
+        .stats {
+            padding: 4rem 5%;
+            background: var(--white);
+            margin-top: -3rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 2rem;
+            background: var(--bg-light);
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-icon {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+
+        .stat-number {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .stat-label {
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* About Section */
+        .about {
+            padding: 6rem 5%;
+            background: var(--white);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-tag {
+            display: inline-block;
+            background: rgba(52, 152, 219, 0.1);
+            color: var(--accent-color);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .section-header h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            align-items: center;
+        }
+
+        .about-image {
+            position: relative;
+        }
+
+        .about-image img {
+            width: 50%;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+ 			width: 16rem; 
+ 		}
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            right: -20px;
+            bottom: -20px;
+            border: 3px solid var(--accent-color);
+            border-radius: 20px;
+            z-index: -1;
+ 			width: 18.3rem; 
+      }
+
+        .about-content h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .about-content p {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        /* Skills Section */
+        .skills {
+            padding: 6rem 5%;
+            background: var(--bg-light);
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .skill-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .skill-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--accent-color), var(--secondary-color));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .skill-icon i {
+            font-size: 2.5rem;
+            color: var(--white);
+        }
+
+        .skill-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .skill-list {
+            list-style: none;
+        }
+
+        .skill-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .skill-list li:last-child {
+            border-bottom: none;
+        }
+
+        /* Projects Section */
+        .projects {
+            padding: 6rem 5%;
+            background: var(--white);
+        }
+
+        .projects-filter {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-btn {
+            padding: 0.75rem 2rem;
+            border: none;
+            background: var(--bg-light);
+            color: var(--text-dark);
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .filter-btn.active,
+        .filter-btn:hover {
+            background: var(--primary-color);
+            color: var(--white);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .project-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            position: relative;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+        }
+
+        .project-image {
+            height: 125px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .project-image i {
+            font-size: 1.5rem;
+            color: rgba(255,255,255,0.3);
+        }
+
+        .project-location {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .project-location i {
+            color: var(--accent-color);
+        }
+
+        .project-date {
+            position: absolute;
+            bottom: 1rem;
+            left: 1rem;
+            background: rgba(0,0,0,0.7);
+            color: var(--white);
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .project-content {
+            padding: 2rem;
+        }
+
+        .project-title {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .project-role {
+            background: rgba(52, 152, 219, 0.1);
+            color: var(--accent-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 600;
+        }
+
+        .project-description {
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .project-achievements {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: auto;
+        }
+
+        .achievement-badge {
+            background: rgba(52, 152, 219, 0.1);
+            color: var(--accent-color);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* Project Modal */
+        .project-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: var(--white);
+            z-index: 2000;
+            display: none;
+            flex-direction: column;
+            overflow-y: auto;
+        }
+
+        .project-modal.active {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-back-btn {
+            position: fixed;
+            top: 2rem;
+            left: 2rem;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 50px;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            z-index: 2001;
+            transition: all 0.3s ease;
+        }
+
+        .modal-back-btn:hover {
+            background: var(--accent-color);
+            transform: translateY(-2px);
+        }
+
+        .modal-image-container {
+            width: 100%;
+            height: 55vh;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 1rem; /* Space for back button */
+        }
+
+        .modal-image-container img {
+            max-width: 80%;
+            max-height: 100%;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .modal-text-area {
+            padding: 1.5rem 5%;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Timeline Section */
+        .timeline {
+            padding: 6rem 5%;
+            background: var(--bg-light);
+        }
+
+        .timeline-container {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* Continuous vertical line */
+        .timeline-line {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--accent-color);
+            transform: translateX(-50%);
+            z-index: 1;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2.5rem;
+            display: flex;
+            align-items: center;
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .timeline-item.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Dot positioned exactly on the line */
+        .timeline-dot {
+            position: absolute;
+            left: calc(50% - 12px); /* Centered on the 4px line (radius 12px) */
+            width: 24px;
+            height: 24px;
+            background: var(--accent-color);
+            border-radius: 50%;
+            border: 3px solid white;
+            box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.3);
+            z-index: 2;
+        }
+
+        .timeline-content {
+            width: calc(50% - 40px); /* Leave room for dot */
+            padding: 1.5rem;
+            background: white;
+            border-radius: 16px;
+            box-shadow: var(--shadow);
+        }
+
+        .timeline-item:nth-child(odd) {
+            justify-content: flex-start;
+            margin-right: auto;
+        }
+
+        .timeline-item:nth-child(even) {
+            justify-content: flex-end;
+            margin-left: auto;
+        }
+
+        /* Mobile responsive */
+        @media (max-width: 768px) {
+            .timeline-line { left: 20px; transform: none; }
+            .timeline-dot { left: calc(20px - 12px); }
+            .timeline-item:nth-child(odd),
+            .timeline-item:nth-child(even) {
+                justify-content: flex-start;
+                margin-left: 50px;
+                width: 100%;
+            }
+            .timeline-content { width: 100%; }
+             .nav-links { display: inline; }
+            .about-grid { grid-template-columns: 1fr; }
+       }
+
+        /* Contact Section */
+        .contact {
+            padding: 6rem 5%;
+            background: var(--white);
+			-webkit-user-select: text;
+			user-select: text;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .contact-card {
+            background: var(--bg-light);
+            padding: 2.5rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            background: var(--white);
+            box-shadow: var(--shadow);
+        }
+
+        .contact-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+        }
+
+        .contact-icon i {
+            font-size: 2rem;
+            color: var(--white);
+        }
+
+        .contact-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .contact-card p,
+        .contact-card a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-card p:hover,
+        .contact-card a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--primary-color);
+            color: var(--white);
+            padding: 4rem 5% 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-logo {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.8);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+            padding-left: 5px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            background: var(--accent-color);
+            transform: translateY(-5px);
+        }
+
+        /* Scroll to top */
+        .scroll-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 50px;
+            height: 50px;
+            background: var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 999;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .scroll-top i {
+            color: var(--white);
+            font-size: 1.2rem;
+        }
+
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .floating { animation: float 3s ease-in-out infinite; }
+
+        /* Print styles */
+        @media print {
+            .navbar, .scroll-top, .modal-back-btn { display: none; }
+            body { background: var(--white); }
+            .project-modal.active { position: static !important; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-water"></i> Dr. Boris Abril</a>
+            
+            <ul class="nav-links">
+                <li><a href="#about"><span style="color: var(--accent-color);">About</span></a></li>
+                <li><a href="#skills"><span style="color: var(--accent-color);">Skills</span></a></li>
+                <li><a href="#projects"><span style="color: var(--accent-color);">Projects</span></a></li>
+                <li><a href="#timeline"><span style="color: var(--accent-color);">Experience</span></a></li>
+                <li><a href="#contact"><span style="color: var(--accent-color);">Contact</span></a></li>
+            </ul>
+
+			<!-- Language Selector (Google Translate) -->
+			<div id="google_translate_element"></div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content animate__animated animate__fadeInUp">
+            <div class="hero-badge floating">
+                <i class="fas fa-certificate"></i> Senior Hydraulic Engineer • Computational Hydroscience Expert • Hydrology • Dam Safety • <br>Water Resources • Flood Risk • River Morphology • Disaster Mitigation • Climate Resilience
+            </div>
+            <h1><br>Civil Engineer, PhD (UK)</h1>
+            <p>With more than three decades of experience in computational hydroscience, engineering and river basin modelling, I help shape resilient solutions to complex water challenges. My work spans high-stakes engineering projects for international organizations and public agencies, including the European Union, the Dutch and British governments, IDB, KfW, GIZ, CAF, and CFE. I have led and contributed to comprehensive studies, applied research, and engineering designs that strengthen water resource management, reduce disaster risk, and support resilient infrastructure.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fas fa-briefcase"></i> View Projects
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="fas fa-envelope"></i> Contact
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="0">
+                <i class="fas fa-globe-americas stat-icon"></i>
+                <div class="stat-number">15 +</div>
+                <div class="stat-label">Years of international experience</div>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                <i class="fas fa-project-diagram stat-icon"></i>
+                <div class="stat-number">50 +</div>
+                <div class="stat-label">Projects completed</div>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-university stat-icon"></i>
+                <div class="stat-number">10 +</div>
+                <div class="stat-label">International institutions</div>
+            </div>
+            <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                <i class="fas fa-award stat-icon"></i>
+                <div class="stat-number">$100M +</div>
+                <div class="stat-label">Investment managed</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-header">
+            <span class="section-tag"><i class="fas fa-user-graduate"></i> Professional Profile</span>
+            <h2></h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-image" data-aos="fade-right">
+                <!-- Placeholder for photo -->
+                <img src="assets/images/BA.jpg">
+            </div>
+            <div class="about-content" data-aos="fade-left">
+                <h3>J. Boris ABRIL C.</h3>
+                <p><strong>Nationality:</strong> Ecuadorian</p>
+                <p><strong>Educational Background:</strong></p>
+                <ul style="list-style: none; margin-bottom: 1.5rem;">
+                    <li><i class="fas fa-university" style="color: var(--accent-color);"></i> PhD in Civil Engineering - University of Birmingham, UK (1997)</li>
+                    <li><i class="fas fa-university" style="color: var(--accent-color);"></i> Civil Engineer - Universidad de Cuenca, Ecuador (1991)</li>
+                </ul>
+                <p><strong>Languages:</strong></p>
+                <ul style="list-style: none;">
+                    <li><i class="fas fa-check" style="color: var(--accent-color);"></i> Spanish (Native)</li>
+                    <li><i class="fas fa-check" style="color: var(--accent-color);"></i> English (Fluent - PhD studies conducted in English)</li>
+                </ul>
+                <p style="margin-top: 1.5rem;"><strong>Areas of Expertise:</strong></p>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                    <span class="achievement-badge"><i class="fas fa-cog"></i> Computational Hydroscience & Engineering</span>
+                    <span class="achievement-badge"><i class="fas fa-bridge"></i> River Hydraulics & Morphology</span>
+                    <span class="achievement-badge"><i class="fas fa-cogs"></i> CFD Modelling</span>
+                    <span class="achievement-badge"><i class="fas fa-cloud-rain"></i> Hydrology</span>
+                    <span class="achievement-badge"><i class="fas fa-map"></i> Flood Hazard & Risk Mapping</span>
+                    <span class="achievement-badge"><i class="fas fa-shield-alt"></i> Disaster Mitigation</span>
+                    <span class="achievement-badge"><i class="fas fa-water"></i> Water Resources & Basin Planning</span>
+                    <span class="achievement-badge"><i class="fas fa-cloud"></i> Climate Resilience & Adaptation</span>
+                    <span class="achievement-badge"><i class="fas fa-leaf"></i> Hydropower & Environmental flows</span>
+                    <span class="achievement-badge"><i class="fas fa-building"></i> Water & Urban infrastructure</span>
+                    <span class="achievement-badge"><i class="fas fa-shield-alt"></i> Dam Safety</span>
+                    <span class="achievement-badge"><i class="fas fa-exchange"></i> Numerical & Geospatial Research</span>
+                    <span class="achievement-badge"><i class="fas fa-exchange"></i> GIS-CAD-CFD Automation Tools</span>
+                    <span class="achievement-badge"><i class="fas fa-database"></i> Data Analysis & Visualization</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="section-header">
+            <span class="section-tag"><i class="fas fa-tools"></i> Skills & Knowledge</span>
+            <h2>Tools & Technologies</h2>
+        </div>
+        <div class="skills-grid">
+            <!-- Software -->
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="skill-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3>Hydrological & hydrodynamic Modelling</h3>
+                <ul class="skill-list">
+                    <li><strong>Hydrology & Reservoir Management:</strong> HEC-HMS, HEC-ResSim</li>
+                    <li><strong>1D/2D:</strong> HEC-RAS, BASEMENT, IBER, TELEMAC, MIKE 21, DELFT3D, SRH-2D</li>
+                    <li><strong>3D CFD:</strong> FLOW-3D, OpenFOAM, Autodesk CFD, REEF3D, StarCCM+, DualSPHysics</li>
+                    <li><strong>Hydraulic Structures:</strong> Flow-3D Hydro, OpenFOAM, HY-8</li>
+                </ul>
+            </div>
+
+            <!-- GIS & CAD -->
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="skill-icon">
+                    <i class="fas fa-map-marked-alt"></i>
+                </div>
+                <h3>Computer Aided Design & Geospatial Analysis</h3>
+                <ul class="skill-list">
+                    <li><strong>CAD:</strong> AutoCAD Civil 3D, Rhinoceros, SpaceClaim, Carlson P3D, FreeCAD, Blender</li>
+                    <li><strong>GIS:</strong> QGIS, ArcGIS, SAGA-GIS, Global Mapper, FME</li>
+                    <li><strong>Data Analysis:</strong> Tecplot, ParaView, Python, PTC Mathcad, Excel, OriginLab, QGIS</li>
+                </ul>
+            </div>
+
+            <!-- Programming -->
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="skill-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Software Development</h3>
+                <ul class="skill-list">
+                    <li><strong>Languages:</strong> C/C++, Python, FORTRAN, Batch, Bash, Assembly</li>
+                    <li><strong>Tools:</strong> C++ Qt Creator, C++ RAD Studio, Visual Studio Code, Cline (AI), Anaconda, Miniforge</li>
+                    <li><strong>Automation:</strong> Proprietary C++ toolbox for GIS-CAD-CFD processing via PyQGIS, GDAL, SAGA, PostGIS, LandXML, H5, NetCDF, Serafin, Xdmf, SMS, VTK</li>
+                </ul>
+            </div>
+
+            <!-- Research -->
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="skill-icon">
+                    <i class="fas fa-flask"></i>
+                </div>
+                <h3>Research & Publications</h3>
+                <ul class="skill-list">
+                    <li><strong>Papers published:</strong> Journal of Hydraulic Research (IAHR), International Conferences, Journal of UK's Inst. of Civ Eng (ICE)</li>
+                    <li><strong>Custom models:</strong> RIMA (river morphodynamics), RFMFEM (lateral flow distribution), FET1D (transient seepage-soil consolidation), ATEF (groundwater flow), ASFE3D (3D structural analysis)</li>
+                    <li><strong>Collaborations:</strong> U. Birmingham & EPSRC (UK), UNESCO-IHE (Netherlands), NCCHE (USA), U. Cuenca (Ecuador)</li>
+                </ul>
+            </div>
+
+            <!-- Languages -->
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="skill-icon">
+                    <i class="fas fa-language"></i>
+                </div>
+                <h3>Languages</h3>
+                <ul class="skill-list">
+                    <li><strong>Spanish:</strong> Native (Mother tongue)</li>
+                    <li><strong>English:</strong> Fluent - Speaking, reading and writing (PhD studies in English)</li>
+                </ul>
+            </div>
+
+            <!-- Certifications -->
+            <div class="skill-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="skill-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h3>Certifications</h3>
+                <ul class="skill-list">
+                    <li><strong>Civil Engineer:</strong> SENECYT Ecuador (Reg. 1007-07-794307)</li>
+                    <li><strong>PhD in Civil Engineering:</strong> SENECYT Ecuador (Reg. 8261162929)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="section-header">
+            <span class="section-tag"><i class="fas fa-briefcase"></i> Featured Projects</span>
+            <h2>Recent Projects<br>(Last 15 Years)</h2>
+            <p style="max-width: 700px; margin: 1rem auto 0; color: var(--text-light);">
+                Selection of most relevant international and local projects. Click any card to view detailed information and technical descriptions.
+            </p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="projects-filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="germany">Germany</button>
+            <button class="filter-btn" data-filter="oman">Oman</button>
+            <button class="filter-btn" data-filter="australia">Australia</button>
+            <button class="filter-btn" data-filter="ecuador">Ecuador</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+            <!-- Project 1: Germany/Ecuador Climate Resilience -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="0" data-filter="germany ecuador"
+				data-image="assets/images/p01.jpg" data-project-id="p01">                
+				<div class="project-image">
+                    <i class="fas fa-temperature-high"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Germany / Ecuador</span>
+                    <span class="project-date">2026</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Urban Climate Resilience Projects Portfolio
+                        <span class="project-role">Team Leader - GITEC-IGIP / KfW (Germany) - BDE (Ecuador)</span>
+                    </h3>
+                    <p class="project-description">
+                        Led the development of a portfolio of urban climate resilience projects for 20 selected municipalities in Ecuador, identifying climate risks and vulnerabilities, analyzing existing plans and initiatives, and developing prioritization methodologies using Analytic Hierarchy Process (AHP). Euro 16.5M investment.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-check-circle"></i> 20 Municipalities</span>
+                        <span class="achievement-badge"><i class="fas fa-chart-line"></i> AHP Methodology</span>
+                        <span class="achievement-badge"><i class="fas fa-thermometer"></i> Climate Resilience</span>
+                        <span class="achievement-badge"><i class="fas fa-users"></i> Local Adaptation</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Oman Flood Hazard Mapping -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="100" data-filter="oman"
+				data-image="assets/images/p02.jpg" data-project-id="p02">
+                <div class="project-image">
+                    <i class="fas fa-water"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Sultanate of Oman</span>
+                    <span class="project-date">2024-2026</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Flood Hazard Mapping & Risk Management Planning
+                        <span class="project-role">Senior Hydraulic Engineer - Asoc. Renardet S.A. & Partners LLC / Hydraulics Research Wallingford</span>
+                    </h3>
+                    <p class="project-description">
+                        Updating and preparation of flood hazard maps and flood risk management & emergency plans for governorates: Muscat, Dhofar, Musandam, Sharqiyah, Wusta, Dakhliyah, Dhahirah, and Buraimi. Large-scale grid distributed rainfall/runoff (rain-on-grid) modelling with HEC-RAS 2D at national scale.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-coins"></i> $7.74M budget</span>
+                        <span class="achievement-badge"><i class="fas fa-map"></i> 7 Governorates</span>
+                        <span class="achievement-badge"><i class="fas fa-exclamation-triangle"></i> Flood Risk & Damage Analysis</span>
+                        <span class="achievement-badge"><i class="fas fa-cloud-rain"></i> Rain-on-grid modelling</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Australia Dam Analysis -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="200" data-filter="australia"
+				data-image="assets/images/p03.jpg" data-project-id="p03">
+                <div class="project-image">
+                    <img src="assets/images/power2.png" style="width: 64px; height:64px; "/>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Queensland, Australia</span>
+                    <span class="project-date">2022</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Paradise Dam Analysis - Burnett River
+                        <span class="project-role">Computational Hydroscience Expert - Hydro-science, Modeling, Simulation and Consulting LLC (USA)</span>
+                    </h3>
+                    <p class="project-description">
+                        Preliminary dam analysis to assess potential consequences for a water supply multi-purpose project due to spillway design changes. Comprehensive analysis using 2D and 3D CFD models (FLOW-3D, REEF3D) with discharges up to 40,000 m³/s.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-ship"></i> CFD Modelling</span>
+                        <span class="achievement-badge"><i class="fas fa-tint"></i> 40,000 m³/s</span>
+                        <span class="achievement-badge"><i class="fas fa-balance-scale"></i> Water Balance</span>
+                        <span class="achievement-badge"><i class="fas fa-water"></i> Reservoir Operation</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: Ecuador El Cebollar Drinking Water -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="300" data-filter="ecuador"
+				data-image="assets/images/p04.jpg" data-project-id="p04">
+                <div class="project-image">
+                    <i class="fas fa-tint"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Cuenca, Ecuador</span>
+                    <span class="project-date">2021-2022</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        El Cebollar Drinking Water Plant Optimization
+                        <span class="project-role">Hydraulics Specialist - ACOTECNIC / ETAPA</span>
+                    </h3>
+                    <p class="project-description">
+                        Supervision of hydraulic and sanitary studies to improve the existing drinking water plant of El Cebollar. Applied 3D CFD modelling for transcritical flow in rapid mix, flocculation, and sedimentation units. Improved treatment capacity up to 1000 l/s with an investment of ~USD 3 million.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-users"></i> 1000 l/s capacity</span>
+                        <span class="achievement-badge"><i class="fas fa-coins"></i> $3M investment</span>
+                        <span class="achievement-badge"><i class="fas fa-ship"></i> CFD Modelling</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5: Ecuador Cuenca Urban Flood Studies -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="400" data-filter="ecuador"
+				data-image="assets/images/p05.jpg" data-project-id="p05">
+                <div class="project-image">
+                    <i class="fas fa-industry"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Cuenca, Ecuador</span>
+                    <span class="project-date">2021</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Flood Hazard Mitigation - Urban Area of Cuenca
+                        <span class="project-role">Fluvial Hydraulics & River Morphology Specialist - Municipality of Cuenca</span>
+                    </h3>
+                    <p class="project-description">
+                        Flood hazard mitigation and territorial planning for main rivers in the urban area of Cuenca. Modeled 48.7 km with 2D depth-averaged tools for return periods of 2, 20, and 100 years. Generated georeferenced hazard maps identifying critical zones and vulnerable assets.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-industry"></i> 48.7 km modeled</span>
+                        <span class="achievement-badge"><i class="fas fa-water"></i> Flood Control</span>
+                        <span class="achievement-badge"><i class="fas fa-map"></i> Urban Area</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6: Ecuador Coca River -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="500" data-filter="ecuador"
+				data-image="assets/images/p06.jpg" data-project-id="p06">
+                <div class="project-image">
+                    <i class="fas fa-mountain"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Napo & Sucumbíos, Ecuador</span>
+                    <span class="project-date">2020-2021</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Coca River Morphological Study - Codo Sinclair Hydropower Plant
+                        <span class="project-role">River Morphology Specialist - CELEC EP</span>
+                    </h3>
+                    <p class="project-description">
+                        Initial fluvio-morphologic study of the Coca River to determine the equilibrium profile between the former San Rafael waterfall (150 m height) and the water intake structures of the Codo Sinclair hydropower plant (1,500 MW), following the disappearance of this waterfall in February 2020.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-bolt"></i> 1,500 MW</span>
+                        <span class="achievement-badge"><i class="fas fa-ruler-combined"></i> 19 km study reach</span>
+                        <span class="achievement-badge"><i class="fas fa-exclamation-triangle"></i> Erosion Analysis</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6p: Ecuador Esmeraldas Water -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="300" data-filter="ecuador"
+				data-image="assets/images/p06p.jpg" data-project-id="p06p">
+                <div class="project-image">
+                    <i class="fas fa-tint"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Esmeraldas, Ecuador</span>
+                    <span class="project-date">2016-2018</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Regional Drinking Water Project - Esmeraldas
+                        <span class="project-role">Hydraulic & River Morphology Specialist - GAUFF-CONTEC-ACOTECNIC / Banco del Estado / IDB</span>
+                    </h3>
+                    <p class="project-description">
+                        Improvement of the current Esmeraldas regional drinking water system with a 25-year life cycle for an estimated population of 500,000 people. Hydrodynamic studies in the Esmeraldas River estuary using 1D and 2D models.  3D CFD studies of the water intake structure. Total civil infrastructure investment of $90.3 million USD.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-users"></i> 500,000 inhabitants</span>
+                        <span class="achievement-badge"><i class="fas fa-coins"></i> $90.3M investment</span>
+                        <span class="achievement-badge"><i class="fas fa-ship"></i> Estuary Studies</span>
+                        <span class="achievement-badge"><i class="fas fa-ship"></i> 3D CFD Studies</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 7: Ecuador Macas Flood Studies -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="600" data-filter="ecuador"
+				data-image="assets/images/p07.jpg" data-project-id="p07">
+                <div class="project-image">
+                    <i class="fas fa-city"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Macas, Ecuador</span>
+                    <span class="project-date">06-08/2014</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        City of Macas Flood Studies
+                        <span class="project-role">Flood Studies Director - GAD Municipal de Morona Santiago</span>
+                    </h3>
+                    <p class="project-description">
+                        Urban Territorial Ordering Plan for the city of Macas and expansion areas including General Proaño parish. Specialized studies using 2D models for Upano (20 km), Jurumbaino (7.5 km) and Copueno (1.5 km) Rivers within the urban area to study flooding risks from extreme hydrological events.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-map"></i> 3 Rivers</span>
+                        <span class="achievement-badge"><i class="fas fa-chart-bar"></i> Flood Maps</span>
+                        <span class="achievement-badge"><i class="fas fa-shield-alt"></i> Mitigation Measures</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 8: Ecuador Paute River Basin -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="700" data-filter="ecuador"
+				data-image="assets/images/p08.jpg" data-project-id="p08">
+                <div class="project-image">
+                    <i class="fas fa-water"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Cuenca, Ecuador</span>
+                    <span class="project-date">2006-2015</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Paute River Basin Development - Hydraulic Master Plan
+                        <span class="project-role">Fluvial & Morphology Expert - European Union / CGPAUTE</span>
+                    </h3>
+                    <p class="project-description">
+                        International Technical Missions for the development of the Paute River basin, including hydrodynamic analysis, fluvial morphology, bed stabilization, and control structure design. Collaboration with European experts under agreement ECU-B7-3100/01/0031.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-book-reader"></i> Expert Missions</span>
+                        <span class="achievement-badge"><i class="fas fa-euro-sign"></i> European Union</span>
+                        <span class="achievement-badge"><i class="fas fa-tools"></i> Stabilization</span>
+                        <span class="achievement-badge"><i class="fas fa-chart-line"></i> Master Plan</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 9: Ecuador Mazar Hydropower -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="800" data-filter="ecuador"
+				data-image="assets/images/p09.jpg" data-project-id="p09">
+                <div class="project-image">
+                    <i class="fas fa-bolt"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Cuenca, Ecuador</span>
+                    <span class="project-date">2005-2006</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Mazar Hydropower Project
+                        <span class="project-role">Hydraulic Structures Coordinator - HIDROPAUTE S.A.</span>
+                    </h3>
+                    <p class="project-description">
+                        Coordination of follow-up studies and supervision of technical reports for the hydropower project consisting of a CF Rockfill Dam 166 m height with 160 MW generation. Estimated budget of $500 million USD.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-bolt"></i> 160 MW</span>
+                        <span class="achievement-badge"><i class="fas fa-mountain"></i> 166 m height</span>
+                        <span class="achievement-badge"><i class="fas fa-coins"></i> $500M budget</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 10: Ecuador Santiago Hydropower -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="900" data-filter="ecuador"
+				data-image="assets/images/p10.jpg" data-project-id="p10">
+                <div class="project-image">
+                    <i class="fas fa-leaf"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Cuenca, Ecuador</span>
+                    <span class="project-date">2013-2015</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Santiago Hydropower Project - Ecological Discharge Studies
+                        <span class="project-role">Hydraulic Specialist - ACOTECNIC / CELEC EP / CFE Mexico</span>
+                    </h3>
+                    <p class="project-description">
+                        Hydropower generation of 3,600 MW through study and design of a dam 150 m height, reservoir 1,500 Hm³, and spillway for peak discharge 20,000 m³/s. Ecological discharge regime studies to determine preliminary ecological discharge regimen based on eco-hydraulic requirements and local indicators.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-leaf"></i> Ecological Flow</span>
+                        <span class="achievement-badge"><i class="fas fa-fish"></i> Native Species</span>
+                        <span class="achievement-badge"><i class="fas fa-bolt"></i> 3,600 MW</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 11: Ecuador Inter-basin Water Management -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="100" data-filter="ecuador"
+				data-image="assets/images/p11.jpg" data-project-id="p11">
+                <div class="project-image">
+                    <i class="fas fa-water"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Santa Elena, Ecuador</span>
+                    <span class="project-date">2012-2013</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Inter-basin Water Resources Management - Chongón-Sube y Baja System
+                        <span class="project-role">Hydraulics Specialist - ACOTECNIC / SENAGUA</span>
+                    </h3>
+                    <p class="project-description">
+                        Conveyance of water from artificial Chongon reservoir to San Vicente dam. Designed 10 m height weir, geo-membrane lined channel, new pumping station and pipelines. Increased capacity with additional discharge of 4.6 m³/s diverted from Bejuco stream. Total investment ~USD 40 million.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-tint"></i> 4.6 m³/s diversion</span>
+                        <span class="achievement-badge"><i class="fas fa-coins"></i> $40M investment</span>
+                        <span class="achievement-badge"><i class="fas fa-map"></i> Inter-basin Transfer</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 12: Ecuador Monjas River -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="200" data-filter="ecuador"
+				data-image="assets/images/p12.jpg" data-project-id="p12">
+                <div class="project-image">
+                    <i class="fas fa-mountain"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Quito, Ecuador</span>
+                    <span class="project-date">2012</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Expert Supervision Consultancy - Monjas River Stabilization
+                        <span class="project-role">Expert in Fluvial Hydraulics & River Morphology - EPMAPS</span>
+                    </h3>
+                    <p class="project-description">
+                        Conceptual analysis of erosion and morphologic problems within the study reach. Appraised studies by Tecnosuelos Cia. Ltda. for pre-feasibility and feasibility studies for slopes and bed stabilization structures. Elaborated recommendations for definitive design stage and scientific dissemination of alternatives.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-shield-alt"></i> Slope Stabilization</span>
+                        <span class="achievement-badge"><i class="fas fa-book-open"></i> Technical Dissemination</span>
+                        <span class="achievement-badge"><i class="fas fa-check-circle"></i> Expert Supervision</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 13: Ecuador Santo Domingo Sewerage -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="300" data-filter="ecuador"
+				data-image="assets/images/p13.jpg" data-project-id="p13">
+                <div class="project-image">
+                    <i class="fas fa-industry"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Santo Domingo, Ecuador</span>
+                    <span class="project-date">2013-2015</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Stormwater and Sewerage System Master Plan - Santo Domingo
+                        <span class="project-role">Project's Director - ACOTECNIC / HANSOL EME</span>
+                    </h3>
+                    <p class="project-description">
+                        Drinking water supply and sewage system extension for ~600,000 inhabitants. Developed topographic, bathymetric, hydrological, hydraulic, geotechnical, and water quality studies. Pre-feasibility design of main storm culvert system, derivation structures, and sewage treatment plant with 25-year life cycle. Total budget ~USD 100 million.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-users"></i> 600,000 inhabitants</span>
+                        <span class="achievement-badge"><i class="fas fa-coins"></i> $100M budget</span>
+                        <span class="achievement-badge"><i class="fas fa-leaf"></i> Sanitation Standards</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 14: Ecuador Zhumir Drop Structure -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="400" data-filter="ecuador"
+				data-image="assets/images/p14.jpg" data-project-id="p14">
+                <div class="project-image">
+                    <i class="fas fa-water"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Cuenca, Ecuador</span>
+                    <span class="project-date">2014-2015</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Revision Design of Zhumir Drop Structure - Paute River
+                        <span class="project-role">Director-Consultant in Fluvial Hydraulics - SENAGUA</span>
+                    </h3>
+                    <p class="project-description">
+                        Evaluation and follow-up of morphological evolution of the Paute River bed, seriously affected by gravel mining activities. Established new equilibrium profile within study reach. Reviewed design of Zhumir drop structure aimed to control bed erosion and complete stabilization of the Paute River.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-ruler-combined"></i> Equilibrium Profile</span>
+                        <span class="achievement-badge"><i class="fas fa-shield-alt"></i> Bed Erosion Control</span>
+                        <span class="achievement-badge"><i class="fas fa-tools"></i> Drop Structure Design</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 15: Ecuador Macara-Catamayo Highway -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="500" data-filter="ecuador"
+				data-image="assets/images/p15.jpg" data-project-id="p15">
+                <div class="project-image">
+                    <i class="fas fa-road"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Loja, Ecuador</span>
+                    <span class="project-date">2012</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        Final Studies for Macara-Catamayo Highway - Jorupe River
+                        <span class="project-role">Consultant Specialist in Fluvial Hydraulics & River Morphology - ICA / LEON & GODOY</span>
+                    </h3>
+                    <p class="project-description">
+                        Preliminary technical appraisal of Jorupe River at Sabiango-Macará highway as part of project supervision for final studies of rectification and improvement of 167 km long highway. Analyzed morphology problems, visited affected reach between chainage 8+000 to 20+000 (12 km). Identified braided river conditions with torrential hydrology and erodible banks.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-road"></i> 167 km highway</span>
+                        <span class="achievement-badge"><i class="fas fa-water"></i> Braided River Analysis</span>
+                        <span class="achievement-badge"><i class="fas fa-map-marker-alt"></i> Highway Stability</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 16: Ecuador DAUVIN Inter-basin Water Management -->
+            <div class="project-card" data-aos="fade-up" data-aos-delay="700" data-filter="ecuador"
+				data-image="assets/images/p16.png" data-project-id="p16">                
+				<div class="project-image">
+                    <i class="fas fa-water"></i>
+                    <span class="project-location"><i class="fas fa-map-marker-alt"></i> Guayas/Los Ríos, Ecuador</span>
+                    <span class="project-date">2010-2011</span>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">
+                        DAUVIN Inter-basin Water Resources Management
+                        <span class="project-role">Hydraulics Specialist - SENAGUA / ACOTECNIC</span>
+                    </h3>
+                    <p class="project-description">
+                        Optimized water management across 215,000 Ha in the Guayas and Los Ríos provinces. Designed complex fluvial network modelling and inflatable regulating structures to improve seasonal availability for irrigation, navigation, and environmental conservation under a ~USD 170 million budget.
+                    </p>
+                    <div class="project-achievements">
+                        <span class="achievement-badge"><i class="fas fa-map"></i> 215,000 Ha</span>
+                        <span class="achievement-badge"><i class="fas fa-tint"></i> Inflatable Structures</span>
+                        <span class="achievement-badge"><i class="fas fa-coins"></i> $170M Budget</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline" id="timeline">
+        <div class="section-header">
+            <span class="section-tag"><i class="fas fa-history"></i> Professional Trajectory</span>
+            <h2>Career Timeline</h2>
+        </div>
+
+        <div class="timeline-container">
+            <!-- Continuous vertical line -->
+            <div class="timeline-line"></div>
+
+            <!-- 2026 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>2026</strong></p>
+                    <h3 class="timeline-title">Team Leader - Urban Climate Resilience Projects</h3>
+                    <p class="timeline-description">
+                        KfW (Germany) - BDE (Ecuador). Led identification of climate risks and vulnerabilities in 20 Ecuadorian municipalities, analysis of existing plans and initiatives, and development of prioritization methodology using AHP for eligible funding projects.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2024-2026 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>2024-2026</strong></p>
+                    <h3 class="timeline-title">Senior Hydraulic Engineer - Flood Hazard Mapping in Oman</h3>
+                    <p class="timeline-description">
+                        Asoc. Renardet S.A. & Partners / Hydraulics Research Wallingford (UK). Updating and preparation of flood hazard maps and risk management plans for 7 governorates of the Sultanate of Oman, with total budget of $7.74 million USD.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2022 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>2022</strong></p>
+                    <h3 class="timeline-title">Computational Hydroscience Expert - Paradise Dam, Australia</h3>
+                    <p class="timeline-description">
+                        Marland Law / Agribusiness and Advisory. Preliminary dam analysis to assess potential consequences for a water supply multi-purpose project due to spillway design changes in the Burnett River network, Queensland.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2016-2018 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>2016-2018</strong></p>
+                    <h3 class="timeline-title">Hydraulic & River Morphology Specialist - Regional Drinking Water Project, Esmeraldas</h3>
+                    <p class="timeline-description">
+                        State Bank / IDB. Improvement of the regional drinking water system with 25-year life cycle for estimated population of 500,000 people, total investment of $90.3 million USD. Hydrodynamic studies in Esmeraldas River estuary.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2016 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>2016</strong></p>
+                    <h3 class="timeline-title">Hydraulic Specialist - PRONACA Drainage System, Guayaquil</h3>
+                    <p class="timeline-description">
+                        ICA Consultores. Design of drainage and flood control system for the industrial plant of PRONACA located at margins of Guayas River, 500 m from Daule and Babahoyo river junction.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2014-2015 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>2014-2015</strong></p>
+                    <h3 class="timeline-title">Project Director - Macas City Flood Studies</h3>
+                    <p class="timeline-description">
+                        GAD Municipal de Morona Santiago. Urban Territorial Ordering Plan for Macas city and expansion areas including General Proaño parish. 2D modelling for Upano (20 km), Jurumbaino (7.5 km) and Copueno (1.5 km) Rivers.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2013-2015 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>2013-2015</strong></p>
+                    <h3 class="timeline-title">Hydraulic Specialist - Santiago Hydropower Project</h3>
+                    <p class="timeline-description">
+                        CELEC EP / CFE Mexico. 3,600 MW hydropower generation with ecological discharge regime studies for the Santiago River to mitigate ecological effects and conserve ecosystems downstream.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2010-2015 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>2010-2015</strong></p>
+                    <h3 class="timeline-title">Fluvial & Morphology Specialist - Paute River Basin</h3>
+                    <p class="timeline-description">
+                        European Union / CGPAUTE. International technical mission for Paute River basin development, including hydrodynamic analysis, fluvial morphology, bed stabilization and control structure design in collaboration with European experts.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2005-2006 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>2005-2006</strong></p>
+                    <h3 class="timeline-title">Hydraulic Structures Coordinator - Mazar Project</h3>
+                    <p class="timeline-description">
+                        HIDROPAUTE S.A. Coordination of follow-up studies and supervision of technical reports for the hydropower project consisting of CF Rockfill Dam 166 m height with 170 MW generation, estimated budget $500 million USD.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2001-2009 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>2001-2009</strong></p>
+                    <h3 class="timeline-title">Visiting Professor - University of Birmingham, UK</h3>
+                    <p class="timeline-description">
+                        Civil Engineering Department. Advanced research on river modelling; lectures and seminars on river hydraulics and morphology for researchers at Birmingham and other UK universities. Research Grant GR/R54880/01 - EPSRC.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2001-2003 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>2001-2003</strong></p>
+                    <h3 class="timeline-title">Visiting Professor - University of Birmingham, EPSRC</h3>
+                    <p class="timeline-description">
+                        Research Grant GR/R54880/01. Development of Shiono & Knight Method (SKM) for application to mountain and valley-type rivers; knowledge acquisition about Paute River stabilization program; participation in EPSRC networks on Conveyance and Morphology.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 1997-2000 -->
+            <div class="timeline-item" data-aos="fade-right">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date"><strong>1997-2000</strong></p>
+                    <h3 class="timeline-title">River Engineering Consultant - Paute River Rehabilitation</h3>
+                    <p class="timeline-description">
+                        European Union-Ecuador. Studies and design of river engineering works for stabilization of the Paute riverbed; technical reports and project follow-up; preparation of specialized studies on fluvial hydraulics and morphology to develop Hydraulic Master Plan (HMP).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <span class="section-tag"><i class="fas fa-envelope"></i> Get in Touch</span>
+            <h2>Contact Information</h2>
+        </div>
+
+        <div class="contact-grid">
+            <!-- Email -->
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3>Email</h3>
+                <p><a href="mailto:borisabril@hotmail.com">borisabril@hotmail.com</a></p>
+                <p><a href="mailto:jb.abril@gmail.com">jb.abril@gmail.com</a></p>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="contact-icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <h3>Phone</h3>
+                <p><a href="tel:+593995281557"><strong>+593 995281557</strong></a></p>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="contact-icon">
+                    <i class="fab fa-linkedin"></i>
+                </div>
+                <h3>LinkedIn</h3>
+                <p><a href="http://www.linkedin.com/in/dr-boris-abril" target="_blank">linkedin.com/in/dr-boris-abril</a></p>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3>Location</h3>
+                <p>Ecuador</p>
+                <p style="margin-top: 1rem; font-size: 0.9rem;">Available for international projects in-person | hybrid | remotely.</p>
+            </div>
+
+            <!-- Professional Title -->
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="contact-icon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <h3>Professional Title</h3>
+                <p><strong>Dr. Ing.</strong></p>
+                <p>Civil Engineer | PhD in Civil Engineering (UK)</p>
+            </div>
+
+            <!-- Languages -->
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="contact-icon">
+                    <i class="fas fa-language"></i>
+                </div>
+                <h3>Languages</h3>
+                <p><strong>Spanish:</strong> Native (Mother tongue)</p>
+                <p><strong>English:</strong> Fluent - Speaking, reading and writing</p>
+            </div>
+        </div>
+
+        <!-- Map Placeholder -->
+        <!--div style="max-width: 1400px; margin: 4rem auto 0; padding: 2rem; background: var(--bg-light); border-radius: 15px;">
+            <h3 style="text-align: center; color: var(--primary-color); margin-bottom: 1.5rem;">Location</h3>
+            <div style="background: linear-gradient(135deg, rgba(52, 152, 219, 0.1), rgba(26, 95, 122, 0.1)); border-radius: 15px; padding: 4rem; text-align: center;">
+                <i class="fas fa-map" style="font-size: 5rem; margin-bottom: 1.5rem; opacity: 0.3;"></i>
+                <p style="color: var(--text-light);">[Google Maps or similar map can be inserted here]</p>
+            </div>
+        </div-->
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div>
+                <h3 style="font-family: 'Montserrat', sans-serif; font-size: 1.5rem; margin-bottom: 1rem;">Dr. Boris Abril</h3>
+                <p>Senior civil engineer and international consultant with 30+ years of experience.</strong></p>
+                <div class="social-links">
+                    <a href="http://www.linkedin.com/in/dr-boris-abril" target="_blank" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4 style="font-family: 'Montserrat', sans-serif; margin-bottom: 1.5rem;">Quick Links</h4>
+                <ul>
+                    <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                    <li><a href="#about"><i class="fas fa-chevron-right"></i> About Me</a></li>
+                    <li><a href="#projects"><i class="fas fa-chevron-right"></i> Projects</a></li>
+                    <li><a href="#timeline"><i class="fas fa-chevron-right"></i> Experience</a></li>
+                    <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4 style="font-family: 'Montserrat', sans-serif; margin-bottom: 1.5rem;">Professional Services</h4>
+                <p style="color: rgba(255,255,255,0.8); line-height: 2;">
+                    <i class="fas fa-check"></i> River Engineering and Fluvial Morphology<br>
+                    <i class="fas fa-check"></i> Hydraulic and Hydrodynamic Modelling (1D/2D and 3D CFD)<br>
+                    <i class="fas fa-check"></i> Hydrology and Flood Risk Assessment<br>
+                    <i class="fas fa-check"></i> Dam Safety and Hydraulic Structures<br>
+                    <i class="fas fa-check"></i> Urban Drainage and Stormwater Management<br>
+                    <i class="fas fa-check"></i> Water Resources Planning and Climate Resilience<br>
+                </p>
+            </div>
+        </div>
+
+        <div style="text-align: center; padding-top: 3rem; border-top: 1px solid rgba(255,255,255,0.1); margin-top: 3rem;">
+            <p><i>Available for international consulting assignments, technical advisory services, <br>independent specialist roles and multidisciplinary engineering projects.</i></p>
+            <p><br>&copy; 2026 J. Boris Abril C. All rights reserved.</p>
+			<p style="font-size: 0.8rem;"><br>The content of this website, including technical descriptions, methodologies and original materials,<br> may NOT be reproduced or distributed without prior written permission.</p>
+			<a href="assets/privacy-policy.html"><span style="color: var(--accent-color);"><br>Privacy Policy</a>
+
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Project Modal (Full Page View) -->
+    <div class="project-modal" id="projectModal">
+        <button class="modal-back-btn" onclick="closeProject()">
+            <i class="fas fa-arrow-left"></i> Back to Projects
+        </button>
+        
+        <div class="modal-image-container">
+            <!-- Space for project image -->
+            <img src="" alt="Project Image" id="modalImage">
+        </div>
+
+        <div class="modal-text-area">
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+            
+            <!-- Additional detailed description space -->
+            <!--div style="margin-top: 2rem; padding: 1.5rem; background: var(--bg-light); border-radius: 12px;">
+                <h4 style="color: var(--primary-color); margin-bottom: 1rem;"><i class="fas fa-file-alt"></i> Technical Details & Documentation</h4>
+                <p id="modalExternalText">[Insert detailed technical description, methodology, results, and references here. This space is designed for comprehensive project documentation, including hydrodynamic modelling parameters, CFD analysis reports, GIS mapping outputs, and structural design specifications.]</p>
+            </div-->
+
+            <!-- Charts/Visualizations placeholder -->
+            <!--div style="margin-top: 2rem; background: linear-gradient(135deg, rgba(52, 152, 219, 0.1), rgba(26, 95, 122, 0.1)); border-radius: 15px; padding: 2rem; text-align: center;">
+                <i class="fas fa-chart-area" style="font-size: 4rem; margin-bottom: 1rem; opacity: 0.3;"></i>
+                <p>[Space for charts, flood maps, hydrodynamic visualizations, and project diagrams]</p>
+            </div-->
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true,
+            offset: 100
+        });
+
+        // Project Modal Functionality (Embedded Text)
+        const modal = document.getElementById('projectModal');
+        const modalImage = document.getElementById('modalImage');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDesc = document.getElementById('modalDescription');
+        const modalExtText = document.getElementById('modalExternalText');
+
+        document.querySelectorAll('.project-card').forEach(card => {
+            card.addEventListener('click', () => {
+                // Get image path from data attribute
+                const imagePath = card.dataset.image;
+                
+                // Set image source
+                modalImage.src = imagePath || 'assets/images/default-placeholder.jpg';
+                
+                // Load title and original description
+                //modalTitle.textContent = card.querySelector('.project-title').textContent;
+                //modalDesc.textContent = card.querySelector('.project-description').textContent;
+                
+                // Get project ID from data attribute (e.g., "p01")
+                const projectId = card.dataset.projectId || 'default';
+                
+                // Load embedded text content directly from DOM
+                try {
+                    //const hiddenText = document.getElementById(`text-${projectId}`);
+					openProjectView(event, projectId)
+					const hiddenText = document.getElementById('viewContent').innerHTML;
+                    //if (hiddenText) {
+                    //    modalExtText.textContent = hiddenText.textContent;
+                    //} else {
+                    //    modalExtText.textContent = 'Technical details not available.';
+                    //}
+                } catch (error) {
+                    //console.error('Error loading embedded text:', error);
+                    //modalExtText.textContent = 'Not loaded.';
+                }
+                
+                // Show modal & prevent background scroll
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        function closeProject() {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal when clicking outside content area
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal || e.target.closest('.modal-image-container') || e.target.closest('.modal-text-area')) {
+                closeProject();
+            }
+        });
+
+        // Filter Projects
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', function() {
+                filterButtons.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                const filter = this.dataset.filter;
+                
+                document.querySelectorAll('.project-card').forEach(card => {
+                    if (filter === 'all' || card.dataset.filter.includes(filter)) {
+                        card.style.display = '';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Scroll to Top Button
+        const scrollTopBtn = document.getElementById('scrollTop');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        scrollTopBtn.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = this.getAttribute('href');
+                const element = document.querySelector(target);
+                
+                if (element) {
+                    window.scrollTo({
+                        top: element.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.pageYOffset > 100) {
+                navbar.style.background = 'rgba(255, 255, 255, 0.98)';
+                navbar.style.boxShadow = 'var(--shadow)';
+            } else {
+                navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                navbar.style.boxShadow = 'none';
+            }
+        });
+
+        // Timeline Scroll Trigger (Intersection Observer)
+        const timelineItems = document.querySelectorAll('.timeline-item');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.2, rootMargin: '0px 0px -50px 0px' });
+
+        timelineItems.forEach(item => observer.observe(item));
+
+
+        // ==================== PROJECT VIEW FUNCTIONALITY ====================
+        
+        const projectDetails = {
+            'p01': {
+                title: "Urban Climate Resilience Projects Portfolio",
+                imageIcon: "fa-temperature-high",
+                location: "Germany / Ecuador",
+                date: "2026",
+                role: "Team Leader - GITEC-IGIP Consulting Group | KfW / BDE",
+                description: "Led the Preparatory Study to develop a portfolio of potential urban climate resilience projects in Ecuador. The study assessed climate risks and municipal capacities of 20 selected GADM (Gobiernos Autónomos Descentralizados Municipales), then established a transparent process to prioritize municipalities and projects for potential funding under the Urban Climate Resilience Programme.",
+                detailedDescription: "<strong>Project Context & Objectives:</strong><br>Commissioned by KfW and implemented with the Banco de Desarrollo del Ecuador (BDE B.P.), the study was designed to identify municipalities and projects with strong potential to improve local climate resilience. It combined climate-risk and vulnerability analysis with reviews of municipal plans, initiatives, and implementation capacities. A phased prioritization process was planned to select five municipalities, develop a longlist of potential projects, and identify five projects for further consideration. Final selection was subject to eligibility checks and technical, financial, institutional, and local validation.",
+                keyActivities: [
+					"Assessed climate hazards, exposure, vulnerability and risk using available national and local information.",
+					"Developed a GIS-based cartographic database to support spatial analysis and comparable municipal indicators.",
+					"Reviewed municipal plans, climate adaptation initiatives, institutional capacities, and enabling conditions.",
+					"Designed criteria and a prioritization methodology for municipalities and projects.",
+					"Prioritized municipalities, compiled a longlist of potential projects, and identified a shortlist for further assessment.",
+					"Planned interviews, municipal coordination, and field visits to validate shortlisted projects and identify preparatory needs."
+                ],
+                methodology: "<strong>Analytic Hierarchy Process (AHP) Application:</strong><br>The study used a phased, evidence-based approach. First, it reviewed available climate, hazard, exposure, vulnerability, population, infrastructure, and territorial information and organized relevant spatial data for analysis. It then assessed municipal plans, initiatives, and capacities. A multi-criteria prioritization framework, using the Analytic Hierarchy Process (AHP) and participatory pairwise comparisons with KfW and BDE, was designed to rank municipalities and projects. The proposed process included sensitivity analysis, eligibility checks, and further technical, financial, institutional, and territorial validation of shortlisted projects.",
+                deliverables: [
+					"Work plan and implementation schedule.",
+					"Municipal diagnostic covering climate risks, vulnerabilities, plans, capacities, and local initiatives.",
+					"Prioritization methodology for municipalities and projects, for review and validation with KfW and BDE.",
+					"Ranked municipal list and municipalities shortlist.",
+					"Project profile sheets and identified technical or institutional preparatory measures for shortlisted projects.",
+					"Coordination and implementation recommendations, including a responsibility matrix and review of financing mechanisms.",
+					"Preparetion of risk diagnosis and prioritazation methodology reports."
+                ],
+                impact: "The study was intended to help KfW and BDE assess the risk of the municipalities involved, prioritazising those with more urgent need for assistance.  It also intended to identify locally relevant projects that could strengthen urban climate resilience. Its prioritization process was designed to support transparent funding decisions and focus further assessment on projects with potential to reduce climate risk and benefit most vulnerable communities. Funding and implementation decisions remained subject to subsequent validation and approval.",
+                technologies: [
+					"Geographic Information Systems (GIS) and cartographic databases.",
+					"Spatial overlays and indicator-based climate-risk and vulnerability analysis (physical, social, economic dimensions).",
+					"Multi-criteria decision analysis and the Analytic Hierarchy Process (AHP).",
+					"Pairwise comparisons, project ranking, and sensitivity analysis.",
+					"Desk reviews, stakeholder coordination, and AHP workshops for municipality prioritazation.",
+					"RACI responsibility matrix for coordination and implementation.",
+                ],
+                client: "KfW Development Bank Germany - BDE Ecuador",
+                budget: "$16.5 million EURO"
+            },
+            'p02': {
+                title: "Flood Hazard Mapping & Risk Management Planning - Oman",
+                imageIcon: "fas fa-water",
+                location: "Sultanate of Oman",
+                date: "2024-2026",
+                role: "Senior Hydraulic Engineer - Asoc. Renardet S.A. & Partners LLC (Switzerland) / Hydraulics Research Wallingford (UK)",
+                description: "Delivered a comprehensive, three-phase flood risk assessment and management program across seven governorates in the Sultanate of Oman.  My work combined large-scale rainfall-on-grid hydraulic modelling with automated GIS and HEC-RAS data preparation, detailed assessment of vulnerable locations, flood hazard mapping, and flood risk analysis",
+                detailedDescription: "<strong>Project Scope:</strong><br>The consultancy was structured as two project areas. Project 1 covered Muscat, Dhofar, and Musandam. Project 2 covered North and South Al Sharqiyah, Al Wusta, Al Dakhiliyah, Al Dhahirah, and Al Buraimi. Across both projects, preliminary modelling covered 34 basins with a combined area of approximately 117,000 km². For Project 1, I completed detailed modelling for 18 basins covering approximately 44,000 km². Each phase addressed distinct but interconnected components of flood risk management.",
+                phases: [
+                    "<strong>Phase A - Rainfall & Flow Data Analysis:</strong><br>Rainfall data collection and processing, from meteorological stations across the study areas, were carried out by the Hydrology Specialist constituting the basis for rainfall scenarios.  Then I conducted preliminary Flood Risk Assessment (FRA) to identify high-risk zones, developing rainfall-runoff (rain-on-grid) HEC-RAS 2D models to assess peak flood estimating maximum flood extent for a 500-year return period, thus evaluating the most vulnerable areas. Roughness coefficients, infiltration and other parameters were calibrated to local conditions, using available rainfall and hydrometric records from existing gauging stations (wadi flow measurements).",
+                    "<strong>Phase B - Hydraulic Modelling & Hazard Mapping:</strong><br>Executed large-scale grid-distributed detailed rainfall/runoff modelling using HEC-RAS 2D, incorporating infiltration characteristics (SCS-CN method or similar), land use/land cover data, and digital terrain models. Generated detailed flood hazard maps showing water depths, flow velocities, inundated areas for multiple return periods (10, 25, 50, 100 and 500-year events). The pre-processing stage involved massive automation at national scale GIS preprocessing of DTMs, building footprints from satellite imagery, land use classification, and structural inventory (dams, culverts, channels).",
+                    "<strong>Phase C - Risk Management & Emergency Planning:</strong><br>Developed comprehensive Flood Risk Assessments quantifying exposure (assets, populations, infrastructure) to identified hazards; produced Flood Risk Management Plans with mitigation measures ranked by cost-effectiveness and feasibility; created detailed Emergency Response Plans including evacuation routes, warning systems design, resource allocation strategies, and inter-agency coordination protocols."
+                ],
+                methodologies: [
+					"<strong>Distributed rainfall-on-grid modelling:</strong> Applied rainfall directly across the model grid to simulate runoff generation and flow development, incorporating infiltration and land-use characteristics.",
+					"<strong>Return-period scenario analysis:</strong> Modelled 10-, 25-, 50-, 100-, and 500-year rainfall events to assess a range of potential flood conditions.",
+					"<strong>Basin-scale hydraulic analysis:</strong> Conducted preliminary modelling across 34 basins and detailed modelling for 18 basins in Project 1.",
+					"<strong>Multi-resolution terrain preparation:</strong> Combined the 5 m base DTM with updated 1.5 m topographic information in vulnerable areas identified from the preliminary results.",
+					"<strong>Automated HEC-RAS input generation:</strong> Built workflows to generate scenario-specific rainfall inputs, geometry and hydraulic parameters for structures (culverts, dams).",
+					"<strong>Culvert terrain treatment:</strong> Automated terrain modifications around culverts to represent these structures more effectively and reduce hydrodynamic instabilities.",
+					"<strong>Model validation for critical infrastructure:</strong> Validated selected 2D HEC-RAS results with detailed 3D CFD simulations using FLOW-3D and OpenFOAM.",
+					"<strong>Flood risk and damage assessment:</strong> Processed model outputs to map hazards and assess risk by scenario, basin, and sub-basin, including expected annual damage costs and damage information at individual building and land-use polygon level."
+                ],
+                deliverables: [
+					"Preliminary hydraulic modelling of 34 basins across approximately 117,000 km² and detailed modelling of 18 Project 1 basins across approximately 44,000 km².",
+					"Basin terrain datasets combining base and updated topographic information.",
+					"Automated HEC-RAS rainfall scenario inputs for the five return periods.",
+					"Automated HEC-RAS geometry and hydraulic parameter inputs for hundreds of culverts, including local terrain modifications.",
+					"Model results describing flow patterns, velocities, and water depths for flood hazard mapping.",
+					"Flood hazard and risk assessment information, including annual damage-cost estimates and building- and land-use-level damage data.",
+					"3D CFD comparison results for selected critical infrastructure.",
+                    "National-scale GIS database of critical infrastructure and exposure layers",
+                    "Methodology standards for future replication across the Sultanate"
+                ],
+                impact: "The project developed technical information that can help authorities understand flood behaviour across a very large and varied area, from whole basins to vulnerable local sites. The hazard maps and risk assessments are intended to support emergency preparedness, help identify exposed populations and infrastructure, and inform land-use planning and future flood mitigation decisions. The GIS and modelling automation extended this analysis across many basins and scenarios while incorporating more detailed terrain information in selected vulnerable locations. Automated culvert preparation also supported consistent representation of hundreds of structures in the hydraulic models. Together, these approaches helped provide a more detailed evidence base for flood risk management and emergency planning. The project’s stated public purpose includes supporting emergency response and protecting people and property.",
+                technologies: [
+					"<strong>Hydraulic modelling:</strong> HEC-RAS 2D, including distributed rainfall-on-grid simulations.",
+					"<strong>3D computational fluid dynamics:</strong> FLOW-3D and OpenFOAM for selected critical infrastructure comparison cases.",
+					"<strong>GIS and terrain processing:</strong> Automated basin-scale preparation of digital terrain models, seamless integration of 5 m and 1.5 m topographic data, and processing of buildings, land use, roads, dams, and culverts.",
+					"<strong>Model-input automation:</strong> Python automated preparation of rainfall scenario inputs, geometry and hydraulic parameters for hundreds of structures (culverts, dams).",
+					"<strong>Hydraulic terrain adjustment:</strong> Python automated modification around culverts to improve model representation and reduce numerical instability.",
+					"<strong>Flood risk post-processing:</strong> Scenario-based hazard mapping, annual damage-cost estimation, and building- and land-use-level damage assessment.",
+                ],
+                client: "Ministery of Agriculture, Fisheries and Water Resources, Sultanate of Oman",
+                budget: "$7.74 million USD (2.98M OMR)"
+            },
+            'p03': {
+                title: "Paradise Dam Analysis - Burnett River Network",
+                imageIcon: "fas fa-dam",
+                location: "Queensland, Australia",
+                date: "2022",
+                role: "Computational Hydroscience Expert - Hydro-science, Modeling, Simulation and Consulting LLC (USA)",
+                description: "Conducted expert preliminary dam analysis to assess potential consequences for a critical water supply multi-purpose project in the Burnett River network arising from spillway design modifications necessitated by safety concerns.",
+                detailedDescription: "<strong>Project Background:</strong><br>The Paradise Dam serves as a cornerstone of Queensland's water security infrastructure, supplying irrigation water to extensive agricultural areas and drinking water to growing populations. Following identification of hydraulic deficiencies in the original spillway design under extreme flood conditions, spillway modifications were adopted, which required a comprehensive re-evaluation of reservoir behavior and downstream impacts.",
+                studyComponents: [
+                    "<strong>1) Digital Terrain Model (DTM) & Orthophoto Processing:</strong><br>Downloaded and performed advanced geoprocessing on high-resolution DTMs and ortho-photography, integrating datasets into a unified geospatial framework using GIS software. This involved terrain refinement, breakline insertion, classification of surface features.",
+                    "<strong>2) Hydrometric Data Analysis:</strong><br>Downloaded and processed historical hydrologic (evaporation) and hydrometric data from multiple gaging stations distributed throughout the Burnett River network. It included registered limnigraphs evaluation, rating curves verification, and hydrographs estimation at relevant hydrometric stations esential for water balance check.",
+                    "<strong>3) Reservoir Characterization:</strong><br>Performed analysis and verification of reservoir area-volume storage curves using available DTM data, to verify the correct representation of reservoir geometry for flood routing simulations.",
+                    "<strong>4) Flood Routing Verification:</strong><br>Validated flood routing models against observed reservoir levels and gaging station rating curves across the network to ensure model fidelity under historical extreme events.",
+                    "<strong>5) Reservoir Water Balance Assessment:</strong><br>Evaluated the overall water balance of the system, accounting for inflow hydrographs, outflows (evapotranspiration and demand releases), and storage changes to establish baseline operational conditions.",
+                    "<strong>6) Tailwater Stage-Discharge Verification via 2D Modelling:</strong><br>Applied advanced 2D shallow water hydrodynamic models (IBER, BASEMENT, DELFT3D) to verify stage-discharge relationships at dam tailwater locations, ensuring accurate representation of backwater effects and channel conveyance capacity.",
+                    "<strong>7) Spillway Rating Curve Simulation:</strong><br>Simulated spillway rating curves for both the original design (for historical calibration) and modified designs using advanced 2D and 3D CFD models. Specifically employed FLOW-3D and REEF3D models to describe complex free-surface flow and energy loss processes at spillway crests. Maximum simulated discharges reached 40,000 m³/s for extreme flood conditions.",
+                    "<strong>8) Comprehensive Reservoir Operation Analysis:</strong><br>Developed a multi-scenario reservoir operation analysis using HEC-ResSim modelling of two main dams and associated reservoirs (Paradise and Ned Churchward), incorporating: crop water demand estimation using hydrologic response curves; medium-priority demands (irrigation during moderate drought periods); high-priority demands (irrigation and drinking water security); evapotranspiration losses based on local climatology; and assessment of supply deficiencies across a range of scenarios."
+                ],
+                methodologies: [
+                    "3D Computational Fluid Dynamics (CFD) using FLOW-3D for complex spillway flow patterns",
+                    "REEF3D modelling for 2D CFD spillway analysis",
+                    "HEC-ResSim reservoir system simulation with water supply assessment",
+                    "2D shallow water models (IBER, BASEMENT, DELFT3D) for flood routing and rating curves verification",
+                    "Geospatial data integration and terrain refinement workflows"
+                ],
+                deliverables: [
+                    "Expert technical report on dam safety implications of spillway modifications",
+                    "Updated reservoir rating curves incorporating 3D CFD analysis results",
+                    "Flow assessment document quantifying consequences of reduced storage capacity",
+                    "Water supply security analysis with deficiency estimates, under different operation, evapotranspiration, and drought scenarios",
+                ],
+                impact: "The study provided Marland Law & Agribusiness Advisory with a comprehensive scientific basis to inform stakeholder discussions, regulatory submissions, and potential mitigation measures. The 3D CFD analysis was particularly critical in quantifying three-dimensional flow effects that traditional rating curve approaches could not capture—directly informing design modifications.",
+                technologies: [
+                    "FLOW-3D (Flow Science, USA) - 3D CFD for spillway hydraulic analysis",
+                    "REEF3D (NTNU Trondheim, NO) - 2D CFD fluid dynamics modelling",
+                    "IBER (GEAMA, SP), BASEMENT (ETH Zurich, CH), DELFT3D (Deltares, NL) - 2D shallow water modelling for river and reservoir  flood routing, hydrometric rating curves simulation.",
+                    "HEC-ResSim (USACE) - reservoir system operation with analysis",
+                    "QGIS (EU) - geospatial data integration, processing and scientific visualization"
+                ],
+                client: "Marland Law, Agribusiness and Advisory, Australia",
+                budget: "$[Redacted]"
+            },
+            'p04': {
+                title: "El Cebollar Drinking Water Plant Optimization",
+                imageIcon: "fas fa-tint",
+                location: "Cuenca, Ecuador",
+                date: "2021-2022",
+                role: "Hydraulics Specialist - ACOTECNIC Cía. Ltda.",
+                description: "Project Supervision of hydraulic and sanitary studies, carried out by the Consulting Asoc. FICHTNER – ACSAM / Component 2, in order to improve the existing drinking water plant of El Cebollar. As part of the technical supervision, I applied 2D depth-averaged (HEC-RAS) validated with 3D CFD (Flow-3D) modelling for transcritical flow in rapid mix unit, and subcritical flow in the flocculation and sedimentation units. It was aimed at verifying the analysis and designs delivered by the consultants to improve treatment capacity up to 1000 l/s with an investment of ~USD 3 million.",
+                detailedDescription: "<strong>Project Context:</strong><br>The El Cebollar Drinking Water Plant is a critical infrastructure component for the city of Cuenca's water supply system. The project aimed to optimize hydraulic and sanitary performance through comprehensive diagnostic studies, in-situ measurements, and advanced numerical modelling.",
+                studyComponents: [
+					"As part of Project Supervision, I developed 2D and 3D flow modelling aimed at evaluating sanitary parameters, in order to verify the correct analysis and functioning of the contultant's studies and designs on critical units of the Cebollar plant as follows:",
+                    "<strong>1) Hydraulic Diagnosis:</strong><br>Detailed description of flow in existing units including fast mixture (1 unit), hydraulic flocculants (5 units), sediment settling (4 units), filters and cleaning (12 units). Two-dimensional depth-averaged hydrodynamic simulations were carried out for the system of canals, flocculants, and sluice gate operations.",
+                    "<strong>2) In-Situ Measurements:</strong><br>Review and verification of direct measurements of water levels, velocities, discharges, and sanitary parameters at different locations and operational scenarios across the plant to validate model predictions and identify performance bottlenecks.",
+                    "<strong>3) 3D CFD Modelling:</strong><br>Applied three-dimensional Computational Fluid Dynamics modelling for the fast mixture unit due to the complex transcritical flow regime involved. This enabled accurate prediction of mixing efficiency, energy dissipation, and flow distribution patterns.",
+                    "<strong>4) Definitive Design:</strong><br>Review of final design of improvement measures for structures and processes were carried out based on results obtained from the diagnostic phase. Optimized consumption of energy and chemical process efficiency."
+                ],
+                methodologies: [
+                    "3D CFD modelling for transcritical flow regimes",
+                    "2D depth-averaged hydrodynamic simulations",
+                    "In-situ gaging of water levels, velocities, and discharges",
+                    "Sanitary parameter measurement campaigns"
+                ],
+                deliverables: [
+                    "Comprehensive hydraulic diagnosis report",
+                    "3D CFD simulation results for rapid mix unit",
+                    "Definitive design specifications for improvement measures",
+                    "Operational optimization recommendations",
+                    "Energy and chemical efficiency analysis"
+                ],
+                impact: "The project improved the treatment capacity of El Cebollar plant up to 1000 l/s, optimizing energy consumption and chemical process efficiency. The investment of ~USD 3 million directly enhanced urban water security and reduced vulnerability to extreme events.",
+                technologies: [
+                    "3D CFD modelling software (Flow-3D, OpenFOAM)",
+                    "2D shallow water hydrodynamic simulation tools",
+                    "In-situ measurement equipment and processing",
+                    "Data analysis and visualization platforms"
+                ],
+                client: "ETAPA EP, financed by CAF and GIZ",
+                budget: "$3 million USD"
+            },
+            'p05': {
+                title: "Flood Hazard Mitigation - Urban Area of Cuenca",
+                imageIcon: "fas fa-industry",
+                location: "Cuenca, Ecuador",
+                date: "2021",
+                role: "Fluvial Hydraulics & River Morphology Specialist - Municipality of Cuenca",
+                description: "Provided technical consulting to support flood hazard mitigation and territorial planning for main rivers in the urban area of Cuenca. The work assessed available hydrologic and geographic information, modelled 48.7 km of rivers with 2D hydrodynamic tools for return periods of 2, 20, and 100 years.  Produced preliminary flood hazard maps for the main urban rivers, and recommended how flood risk, river corridors, and river protection should be addressed in land use plans.",
+                detailedDescription: "<strong>Project Context:</strong><br>The project aimed to provide capacity building to municipality personnel and technical advice on flood hazard mitigation and planning for the main rivers in the urban area of Cuenca, Ecuador.<br><strong>Development:</strong><br>I reviewed historic flood events, prior studies, available streamflow records, terrain information, and applicable planning provisions. For the preliminary hazard assessment, I developed a 2D hydrodynamic model for the urban river system and estimated flow depths, water levels, velocities, inundation extents, and hazard zones for 2, 20, and 100-year return period scenarios. The assessment covered the Tarqui, Yanuncay, Tomebamba, Machángara, and Cuenca rivers within the urban area. It included processing terrain and imagery, delineating subcatchments and river features, analyzing extreme flows, transferring estimated flows to points of interest, and calibrating or checking model behavior against observed water level and flood event information where available. The results were explicitly preliminary. The report identifies limitations in the available terrain and bathymetric data, including the lack of detailed representation of bridges, walls, buildings, and riverbed elevations. The work also set out priorities for more detailed studies and updated mapping",
+                studyComponents: [
+					"<strong>1) Geospatial data compilation and processing:</strong> Integrated elevation data, orthophotography, drainage information, and other vector data to delineate the study area, microcatchments, river reaches, channels, banks, and floodplains.",
+					"<strong>2) Hydrologic data review:</strong> Compiled historical event information and available river level and discharge records from ETAPA monitoring stations; reviewed data coverage, inconsistencies, and uncertainty.",
+					"<strong>3) Extreme-flow frequency analysis:</strong> Evaluated annual maximum flows and fitted probability distributions, including Gumbel, to estimate flows for selected return periods.",
+					"<strong>4) Flow estimation and transposition:</strong> Estimated design flows at monitoring stations and transferred or adjusted them to relevant locations in the urban river system based on contributing catchment areas.",
+					"<strong>5) Two dimensional hydrodynamic simulation:</strong> Applied a depth averaged shallow water model to simulate flow through channels and floodplains under selected extreme flow scenarios.",
+					"<strong>6) Calibration and uncertainty assessment:</strong> Compared simulated water levels and flow behavior with available observations, discharge information, and documented flood events; identified uncertainty arising from data and model limitations.",
+					"<strong>7) Hazard classification and mapping:</strong> Used modeled water depths, velocities, flow paths, inundation extents, and potential damage severity to develop preliminary flood hazard maps.",
+					"<strong>8) Planning and risk management review:</strong> Reviewed how flood hazard, river corridors, conservation, protection margins, and exposed settlements were addressed in the municipality’s territorial plans, then developed recommendations for mitigation and follow up studies.",
+                ],
+                methodologies: [
+					"Geospatial processing of terrain, aerial imagery, and drainage information to delineate microcatchments, river channels, banks, and floodplains.",
+					"Review of historical hydrometeorological events and streamflow records.",
+					"Statistical analysis of extreme flows, including probabilistic frequency analysis using Gumbel and other fitted distributions.",
+					"Estimation and transfer of design flows to points of interest in the urban study area.",
+					"2D hydrodynamic depth averaged shallow water flow modelling for 48.7 km of main rivers.",
+					"Model calibration and uncertainty review using observed hydrographs, water levels, discharge information, and observed flood extents where available.",
+					"Preliminary georeferenced mapping of inundation and hazard using flow depth, velocity, preferential flow paths, and potential damage severity.",
+					"Technical review of land use and territorial planning provisions related to river protection, flood hazard, conservation, and settlements in exposed areas.",
+                    "Structural and non-structural mitigation proposals"
+                ],
+                deliverables: [
+					"Technical report on flood hazard mitigation for the urban area of Cuenca.",
+					"Preliminary flood hazard estimation report for the main rivers crossing the urban area.",
+					"Preliminary estimates and georreferenced maps of inundation extent, flow depth, velocity, and flood hazard for 2, 20, and 100 year return periods.",
+					"Technical review and recommendations for integrating river and flood considerations into the PDOT and PUGS.",
+					"Conceptual guidance on river corridors, channel protection, structural and nonstructural mitigation, and follow up studies.",
+					"Internal technical training and guidance for municipal planning staff.",
+                    "Capacity building materials for municipality personnel"
+                ],
+                impact: "The project strengthened municipal capacity through technological transfer and technical training. Established guidelines for structural/non-structural mitigation and proactive reduction of hydrometeorological risk. The work provided the Municipality with a preliminary, more current technical basis for considering flood hazard in urban planning and land use decisions. It identified potential hazard areas and data limitations, highlighted where detailed topographic and bathymetric surveys and improved modelling are needed, and outlined measures for protecting river corridors and reducing flood impacts. The reports frame the estimates as planning inputs for follow up studies, rather than definitive hazard boundaries",
+                technologies: [
+					"<strong> GIS and geospatial processing:</strong> terrain models, orthophotography, drainage delineation, river and floodplain mapping, and triangular mesh preparation.",
+					"<strong>Elevation and imagery sources:</strong> SIGTIERRAS 3 m terrain model and 0.3 m orthophotography; ALOS PALSAR 12.5 m elevation data; satellite and basemap imagery from sources including NASA, USGS, Esri, and Google Earth.",
+					"<strong>Hydrologic and hydraulic data:</strong> ETAPA hydrometeorological station records, including water level and flow observations.",
+					"<strong>Modeling:</strong> Two dimensional shallow water hydrodynamic modelling; the report references the BASEMENT hydrodynamic model in the calibration and simulation material.",
+                ],
+                client: "Municipality of the City of Cuenca",
+                budget: "$[Redacted]"
+            },
+            'p06': {
+                title: "Coca River Morphological Study - Codo Sinclair Hydropower Plant",
+                imageIcon: "fas fa-mountain",
+                location: "Napo & Sucumbíos Provinces, Ecuador",
+                date: "2020-2021",
+                role: "River Morphology Specialist - CELEC EP",
+                description: "Executed an urgent initial fluvio-morphologic study of the Coca River to determine the equilibrium profile between the site of the former San Rafael Waterfall (150 m height) and the water intake structures of the Codo Sinclair Hydropower Plant, following the dramatic disappearance of the waterfall in February 2020.  It developed an initial evidence-based model and scenarios to help CELEC assess the potential threat, plan further investigations, and consider stabilization measures.",
+                detailedDescription: "<strong>The Emergency Context:</strong><br>In February 2020, the San Rafael Waterfall (around 150 meters height) on the Coca River suddenly disappeared. The waterfall was located approximately 19 kilometres upstream from the Codo Sinclair hydropower plant's critical water intake structures, which are essential to the operation of Ecuador's largest hydroelectric facility (1,500 MW generating capacity).  The study evaluated the Río Coca between the Salado confluence and approximately 5 km downstream of the former San Rafael Waterfall, a reach of about 24 km. Its central concern was the upstream-moving erosion process and the possibility that it could reach the Coca Codo Sinclair intake. The intake is a critical part of the plant’s water supply system; the report warned that erosion reaching it could threaten the intake’s stability and the plant’s continued operation.",
+                studyComponents: [
+					"<strong>Phase 1)</strong> Assembled terrain, aerial, hydrologic, sedimentologic, geological, geotechnical, and river-monitoring information. It characterized the river before the waterfall collapse and during the 2020 erosion episode, analyzed flow and bed-material conditions, simulated river flow, and diagnosed the channel’s morphological changes. Although hydrologic studies were not part of the original scope, the report includes complementary analysis after identifying inconsistencies in available catchment areas and flow-transposition parameters",
+					"<strong>Phase 2)</strong> Developed and calibrated an initial conceptual model of river regime and sediment transport. The model was used to estimate equilibrium tendencies and compare current, medium-term, and long-term channel-evolution scenarios, including cases with and without erosion of the underlying rock layer. These scenarios helped frame potential consequences for the intake and nearby infrastructure, but the report cautions that they are uncertain and require validation through continued monitoring",
+                ],
+                studyObjectives: [
+                    "Determine the current equilibrium profile of the Coca River bed within the reach affected by waterfall disappearance.",
+                    "Quantify the rate and mechanism of ongoing erosion progressing downstream from the former waterfall site toward the hydropower intake structures.",
+                    "Estimate potential bed level drops at locations of interest, particularly near critical infrastructure.",
+                    "Establish a scientific basis for emergency response planning and long-term monitoring strategy."
+                ],
+                studyComponents: [
+					"<strong>1) Geomatics and terrain-data integration:</strong> Combined aerial imagery, elevation models, and survey data to map the river, valley, and surrounding catchments",
+					"<strong>2) Hydrology and extreme-flow frequency flow analysis:</strong> Reviewed available flow records and estimated flood magnitudes and flow patterns to support river and erosion analysis",
+					"<strong>3) Sedimentology and grain-size analysis:</strong> Examined bed-material samples and imagery to characterize sediment sizes and how the riverbed may resist or respond to erosion",
+					"<strong>4) Hydrodynamic flow simulations:</strong> Modeled flow conditions in the river’s natural and evolving states to estimate flow areas and inform the geomorphology assessment",
+					"<strong>5) Morphological diagnosis:</strong> Compared the river’s historical and observed channel forms to describe erosion, bed-level changes, and sediment deposition",
+					"<strong>6) Conceptual fluvial geomorphology modelling and scenario analysis:</strong> Calibrated an initial model to assess sediment transport and explore possible channel-evolution trends under different assumptions",
+					"<strong>7) Conceptual stabilization alternatives:</strong> Developed two preliminary approaches for stabilizing the riverbed, with the understanding that they may need to change as the river evolves",
+					"<strong>8) Monitoring and follow-on studies:</strong> Recommended future surveys and specialized investigations to track erosion, validate the model, and improve decisions about protecting the Coca Codo Sinclair intake",
+                ],
+                studyApproach: [
+                    "<strong>Geomatics:</strong><br>Integrated detailed topographic surveys using high-resolution DTM to document bed profile changes. Historical aerial imagery analysis provided context on the rate of recent morphologic evolution.",
+                    "<strong>Hydrology:</strong><br>Characterized liquid discharges (flow rates) analysing flow-frequency and flow-duration data at multiple cross-sections along the study reach, including seasonal variability assessment and extreme event characterization.",
+                    "<strong>Morphology & Sedimentology:</strong><br>Performed a comprehensive analysis of bed material composition (grain size distribution), bank stability characteristics, sediment transport capacity vs. actual transport rate, and identification of active erosion/deposition zones. Analyzed flow-frequency and flow-duration data, bed grain sizes, flow areas, sediment mobility, and channel form.   Simulated flow and calibrated a conceptual fluvial geomorphology model against observed channel conditions and erosion progress, considering sediment size samples, geology, geotechnical information, and CELEC’s erosion monitoring.",
+                    "<strong>River Morphology Modelling:</strong><br>Developed specialized river morphology models to quantify sediment transport rates under varying flow conditions, compute preliminary equilibrium profiles, and predict potential bed level drops at multiple locations along the 19-km study reach.  Then evaluated conceptual stabilization options and follow-on monitoring needs.  Considered the implications of erosion reaching the Coca Codo Sinclair intake, while recognizing that the model was an initial assessment rather than a final design basis."
+                ],
+                keyFindings: [
+                    "The disappearance of San Rafael Falls triggered a rapid upstream migration of the hydraulic jump (hydraulic control point), causing progressive bed scour in an upstream direction toward the Codo Sinclair intake.",
+                    "Quantified estimates of potential bed level drops at various locations along the reach, providing preliminary warnings about proximity to critical infrastructure.",
+                    "Identified that the rate of morphologic evolution was non-linear and accelerated as the erosion front approached zones with different sediment characteristics."
+                ],
+                recommendations: [
+					"Continue fluvial geomorphology studies across the full reach and regularly recalibrate the model as the river changes.",
+					"Establish systematic topographic and bathymetric surveys, sediment sampling, geological and geotechnical investigations, and monitoring of the erosion front.",
+					"Prioritize assessment of the reach between the erosion front and the Coca Codo Sinclair intake, given the potential consequences for the intake and the 1,500 MW plant.",
+					"Survey and analyze the reach downstream of the former waterfall, since its stability affects the river reaches upstream.",
+					"Evaluate interim bed and bank protection measures that can adapt to changing river conditions while more complete studies and designs proceed.",
+					"Treat conceptual stabilization alternatives as subject to redesign as the river evolves, and use model results cautiously in decisions affecting the intake and plant infrastructure.",
+                ],
+                deliverables: [
+					"Final definitive technical report and executive summary.",
+					"Integrated terrain and geomatic information for the study reach.",
+					"Hydrologic analyses and flow-frequency and flow-duration assessments using available records.",
+					"Photographic sediment analysis and grain-size results from 11 sites.",
+					"Hydrodynamic flow simulations for natural and evolving river conditions.",
+					"Initial morphological diagnosis and calibrated conceptual fluvial geomorphology model.",
+					"Current, medium-term, and long-term erosion scenarios, including estimated bed-level changes near the intake and other infrastructure.",
+					"Two conceptual river-stabilization alternatives.",
+					"Recommended follow-on studies and monitoring activities."				
+                ],
+                impact: "The study provided CELEC EP with an initial technical framework for assessing a rapidly advancing erosion process that could threaten the Coca Codo Sinclair intake and, consequently, the operation of a 1,500 MW hydropower plant. It connected field and terrain information with flow, sediment, and channel-evolution analysis, identified infrastructure exposed to potential change, and outlined scenarios and stabilization concepts to guide further work.  The report did not establish that the plant would fail or that the modeled bed lowering would occur. Instead, it identified a serious potential risk that required ongoing investigation and monitoring. Its projections were explicitly described as uncertain, making continued surveys and model updates essential to improve the basis for decisions about protecting the intake and associated infrastructure.",
+                technologies: [
+					"<strong>Terrain and imagery:</strong> Combined DTMs from LiDAR and drone surveys, orthophotography and digital elevation models from CELEC, Ecuador’s SIGTIERRAS and IGM, and NASA’s ALOS PALSAR dataset.",
+					"<strong>Geomatics:</strong> GIS processing, a custom geomatic algorithm, and triangular meshes for two-dimensional flow modelling.",
+					"<strong>Hydrology:</strong> Flow records from hydrometric stations processing; Gumbel probability analysis; flow-duration curves; flow transposition.",
+					"<strong>Sediment analysis:</strong> BASEGRAIN for automated object detection and RIMA for grain-size processing.",
+					"<strong>Hydrodynamics:</strong> 2D BASEMENT flow simulations.",
+					"<strong>Evolution analysis:</strong> A calibrated conceptual fluvial geomorphology model for sediment transport and channel-evolution scenarios.",
+                ],
+                client: "Comisión Ejecutora Río Coca, Corporación Eléctrica del Ecuador (CELEC EP)",
+                budget: "$[Redacted]"
+            },
+            'p06p': {
+                title: "Regional Drinking Water Project - Esmeraldas Estuary",
+                imageIcon: "fas fa-tint",
+                location: "Esmeraldas, Ecuador",
+                date: "2016-2018",
+                role: "Hydraulic & River Morphology Specialist - GAUFF-CONTEC-ACOTECNIC consortium",
+                description: "I served as Hydraulic and River Morphology Specialist for the Esmeraldas Regional Drinking Water Project, with infrastructure investment of $90.3 million USD, financed by the Inter-American Development Bank (IDB), designed and built to provide 25-year sustainable drinking water service to approximately 500,000 inhabitants projected by 2040.",
+                detailedDescription: "<strong>Project Significance:</strong><br>The Esmeraldas Project represents a significant investment to improve drinking water security for the region. It was particularly challenging, since the city of Esmeraldas lies on a dynamic estuarine environment where the freshwater intake must be secured against competing forces, such as tidal intrusion from the Pacific Ocean, saline backflow during low-flow periods, and morphologic instability caused by gravel mining activities in the estuary that have altered natural sediment transport patterns.",
+                studyProgram: [
+                    "<strong>Comprehensive Estuary Assessment Program (~22 km reach):</strong><br>The specialist studies encompassed a multi-disciplinary program across approximately 22 kilometres of the Esmeraldas River estuary, from the water intake structure upstream to the Pacific Ocean at the estuarine mouth where port facilities are located. This included:",
+                    "<ul class='ms-3'><li><strong>Hydrology:</strong> Characterization of river basin (20,744 km²), flow regime analysis, tidal influence quantification, and seasonal variability assessment.</li>",
+                    "<li><strong>Oceanography:</strong> I Implemented a Fourier series-based tidal model, capable of predicting water levels at 15-minute intervals, calibrating harmonic constants with observed values.  It was used as downstream boundary conditions for 1d & 2D models used for storm surge modelling and extreme water level characterization in the Esmeraldas estuary for design basis conditions.</li>",
+                    "<li><strong>Bathymetry:</strong> Comprehensive sonar mapping of river bed topography to establish baseline channel geometry and detect morphologic changes over time.</li>",
+                    "<li><strong>Sediment Geotechnics:</strong> I carried out grain-size distribution analysis, shear threshold and form roughness characterization of estuarine deposits.</li>",
+                    "<li><strong>Salinity Measurements:</strong> Field campaigns measuring salinity measurements at multiple depths and locations to quantify the extent and variability of saline intrusion under different flow and tidal conditions.</li>",
+                    "<li><strong>Flow Estuary Modelling (1D & 2D):</strong> I performed and calibration of coupled hydrodynamic models representing the interaction between river discharge, tidal forcing, and estuarine geometry. Models simulated a wide spectrum of conditions from minimum flows (114 m³/s, T=10-year return period) through mean annual discharges (904 m³/s) to extreme flood events (10,853 m³/s, T=100-year return period). Modelling resuls were compared with actual estuary levels registered at the existing water intake during drought seasons.</li>",
+                    "<li><strong>Water Intake Modelling (3D CFD):</strong> I built detailed intake structure geometries in CAD 3D and integrated with surrounding bathymetry to create a complete computational domain.  Then 3D velocity vector fields and detailed flow patterns inside and near the raw water intake to optimise the design shape of the whole structure. Applied at three operating scenarios: minimum flow (T = 10 years), mean flow (Q = 904 m³/s), maximum flood (T = 100 years), plus a construction-phase scenario assuming reduced channel capacity during dredging operations.</li>"
+                ],
+                keyFindings: [
+                    "<strong>Tidal Influence:</strong> Quantified the extent of tidal influence upstream from the estuary mouth, identifying critical reach lengths where saltwater intrusion significantly impacts freshwater abstraction feasibility.",
+                    "<strong>Mining Impacts:</strong> Documented severe morphologic degradation due to extensive gravel mining operations, including: creation of deep scour holes undermining natural banks; reduction of available conveyance capacity increasing flood risk to adjacent communities; alteration of sediment transport pathways affecting downstream ecological processes; and destabilization of port infrastructure through loss of natural protective sandbars.",
+                    "<strong>Optimization Recommendations:</strong> Provided technical specifications for optimized water intake structure design, including optimal location (balancing against saline intrusion depth vs. morphologic stability concerns), structural configuration, and protection measures."
+                ],
+                mitigationRecommendations: [
+                    "Structural interventions to alleviate mining-induced erosion impacts",
+                    "Sediment control structures to restore natural channel morphology where feasible",
+                    "Monitoring protocols for early detection of critical morphologic changes",
+                    "Adaptive management framework linking water supply security with sustainable estuary management"
+                ],
+                deliverables: [
+                    "Hydrodynamic model of the Esmeraldas Estuary (1D & 2D)",
+                    "CFD model of the raw water intake structure (3D)",
+                    "Tide forecasting report for design basis conditions",
+                    "Bathymetric survey and bed evolution analysis",
+                    "Salinity intrusion assessment with intake optimization recommendations",
+                    "Sediment transport and mining impact assessment",
+                    "Flood risk assessment for the proposed water conveyance system",
+                    "Structural design guidelines for erosion protection and flood control"
+                ],
+                impact: "The study directly informed the final design of one of Ecuador's most critical drinking water infrastructure projects. The identification of severe morphologic instability caused by mining activities provided the scientific basis for subsequent regulatory measures restricting gravel extraction in the estuary, protecting both the water supply investment and port operations downstream.",
+                technologies: [
+                    "1D Hydrodynamic Modelling (HEC-RAS 1D)",
+                    "2D Hydrodynamic Modelling (IBER, MIKE 21)",
+                    "3D CFD for detailed intake structure hydraulic analysis (Flow-3D)",
+                    "Bathymetric survey processing, and scientific visualization of modelling results (QGIS)",
+                    "Proprietary tidal harmonic analysis software"
+                ],
+                client: "Banco del Estado, Ecuador, financed by IDB (Inter-American Development Bank), USA",
+                budget: "$90.3 million USD (civil infrastructure investment)"
+            },	
+            'p07': {
+                title: "City of Macas Flood Studies",
+                imageIcon: "fas fa-city",
+                location: "Macas, Ecuador",
+                date: "06-08/2014",
+                role: "Flood Studies Director & Hydraulic Specialist - GAD Municipal de Morona Santiago",
+                description: "Dr. Abril served as Flood Studies Director for the Urban Territorial Ordering Plan of Macas City and expansion areas, including General Proaño parish, conducting comprehensive geomatics, hydrodynamic, and flood hazard studies using 2D models across three rivers within the urban area.  Engineers Estrella & Tobar where responsible for hydrological studies in the project.",
+                detailedDescription: "<strong>Project Context & Objective:</strong><br>Macas is a rapidly growing city in the Amazon region of Ecuador. Urban expansion without adequate consideration of hydrologic constraints posed significant flood risk to developing areas. The project aimed to integrate flood safety into territorial planning decisions.  It hence constitutes a technical study focused on flood risk assessment for the urban planning framework of Macas City. It was commissioned as part of the development of the Urban Territorial Order Plan (POT) for Macas, covering its urban perimeter, immediate area of influence, and the process of conurbation with the General Proaño Parroquia headquarters.<br>The primary objective is to identify potential risk zones for the population, equipment, and infrastructure systems within the study area resulting from extreme hydrological events. By identifying these risks, the project aims to support the formulation of municipal ordinances that prevent illegal occupation of river channels or floodplains.",
+                studyReach: [
+					"The study focuses on three specific water sources within the urban, expansion, and conurbation areas:",
+					"1) River Upano ~20 km reach: Analyzed downstream of its confluence with the Copueno River.",
+					"2) Copueno River ~7.5 km reach: Analyzed at its point of confluence with the Upano River.",
+					"3) Jurumbaino River ~1.5 km reach: Analyzed within Macas, approximately 400 meters downstream of the southern head of the airport runway, facing the current consolidated urban limit.",
+                ],
+                studyActivities: [
+                    "<strong>Hydrologic Analysis:</strong><br>Determination of rainfall intensity-duration-frequency relationships for the region; runoff coefficient estimation based on land use characteristics; hydrograph routing to quantify design flows at critical locations.",
+                    "<strong>2D Hydraulic Modelling:</strong><br>Application of depth-averaged 2D hydrodynamic models to simulate floodplain inundation patterns under extreme hydrological events. The models captured complex flow interactions including channel-bank overbank transitions, confluence effects, and urban infrastructure impacts.",
+                    "<strong>Flood Hazard Mapping:</strong><br>Production of detailed inundation hazard maps for multiple return periods (4-year, 20-year, and 100-year events), showing spatial extent of flooding at different depths and velocities.",
+                    "<strong>Risk Assessment:</strong><br>Preliminary risk assessment identifying threatened buildings, critical infrastructure (main buildings, roads, bridges), and population exposure under various flood scenarios.",
+                    "<strong>Mitigation Proposals:</strong><br>Development of comprehensive proposals for both structural measures (further hydraulic studies and detail designs for flood deffence of main roads) and non-structural measures (land use restrictions, building setback requirements, early warning systems)."
+                ],
+                deliverables: [
+                    "Urban Territorial Ordering Plan incorporating flood risk considerations",
+                    "Flood hazard maps for the three rivers in the urban area",
+                    "Risk assessment report identifying vulnerable zones and populations",
+                    "Structural and non-structural mitigation measure proposals",
+                    "Integration recommendations into PDOT (Plan de Ordenamiento Territorial) and PUGS (Plan de Uso del Suelo General)"
+                ],
+                impact: "The project established a data-driven foundation for sustainable urban development in Macas, ensuring that expansion areas were developed with appropriate flood safety considerations. The approach of integrating hydraulic studies into territorial planning provided a replicable model for other municipalities facing similar challenges.",
+                recommendations: [
+					"Develop correct territorial ordering and municipal ordinances to avoid the population occupying river courses or flood plains.",
+					"Conduct definitive hydraulic studies requiring batimetric measurements of the course and inundable zones with transversal sections every 250m (Upano) and every 50m (Jurumbaino, Copueno).",
+					"Implement structural and non-structural mitigation measures for identified threats.",
+				],	
+				technologies: [
+                    "2D Flood Modelling (IBER and BASEMENT)",
+                    "QGIS/ArcGIS for spatial analysis and map production",
+                    "Hydrologic tools for probability distribution fits and rainfall-runoff models",
+                    "LiDAR/Digital Elevation Model processing",
+					"BASEGRAIN/RIMA programs for automatic detection of grain size distribution of river bed material"
+                ],
+                client: "GAD Municipal de Morona Santiago",
+                budget: "$[Redacted]"
+            },
+            'p08': {
+                title: "Paute River Basin Development - Hydraulic Master Plan",
+                imageIcon: "fas fa-water",
+                location: "Cuenca, Ecuador",
+                date: "2006-2015",
+                role: "Fluvial Hydraulics & River Morphology Expert - European Union / CGPAUTE",
+                description: "I led an extensive technical assistance carrying out missions as Expert for the Technical Cooperation Agreement ECU-B7-3100/01/0031 between the European Union and Ecuador, focusing on comprehensive development of the Paute River Basin management framework.",
+                detailedDescription: "<strong>Project Background:</strong><br>The Paute River Basin has been a focal point of engineering intervention for decades due to recurring problems with gravel mining destabilizing the river channel. The project aimed to develop a sustainable, scientifically-grounded approach to long-term basin management through an integrated Hydraulic Master Plan (HMP).",
+                technicalAssistanceMissions: [
+                    "<strong>International Technical Assistance Missions (ATI):</strong>",
+                    "<strong>ATI No.1 (2006) - Fluvimorphology in the Paute River Basin:</strong><br>Evaluation of morphologic behavior of the Paute River in the Santiago city zone, including assessment of impacts from municipality construction activities, gravel mining operations, and existing river training structures. Provided technical assistance to CGPAUTE (Consejo de Gestión de Aguas del Río Paute) and the Municipality of Santiago for planning short-term preventive actions and developing a long-term stabilization strategy.",
+                    "<strong>ATI No.2 (September-October 2007) - River Morphology & Monitoring Network Recommendations:</strong><br>Technical report on diagnosis of morphologic evolution of the Paute River bed; assessment of mining activity impacts on river morphology; analysis and recommendations for studies/designs within the HMP framework; specifications for monitoring and follow-up of morphologic evolution; construction and maintenance requirements for stabilization structures; definition of information requirements for an optimized hydro-meteorological observation network.",
+                    "<strong>ATI No.3 (September-October 2007) - Fluvial Hydraulics:</strong><br>Evaluation of the proposed Hydraulic Master Plan structures against current morphologic conditions; technical report on hydrodynamic analysis using observed flooding events as case studies—particularly analyzing the devastating June 2007 flood to understand basin response characteristics and identify modelling improvements.",
+                    "<strong>ATI No.4 (March-April 2008) - Systematization of Studies:</strong><br>Systematic review and synthesis of all studies conducted during project execution; preparation of comprehensive presentation documenting results, conclusions, and recommendations for dissemination to CGPAUTE technical staff and the broader engineering community."
+                ],
+                keyFindings: [
+                    "The June 2007 flood event revealed critical deficiencies in existing design assumptions—particularly regarding sediment transport rates and channel response under extreme events.",
+                    "Gravel mining activities had significantly altered natural bed morphology, creating unstable conditions that threatened downstream infrastructure including the Mazar hydropower project.",
+                    "A comprehensive hydro-meteorological monitoring network was identified as essential for adaptive management of basin evolution over time."
+                ],
+                deliverables: [
+                    "Comprehensive diagnosis report on morphologic evolution of the Paute River bed",
+                    "Hydrodynamic analysis of extreme flood events (including June 2007)",
+                    "Assessment of mining activity impacts on river stability",
+                    "Recommendations for HMP structure designs and operational procedures",
+                    "Monitoring network design specifications with information requirements definition",
+                    "Systematized synthesis report consolidating all project outputs"
+                ],
+                impact: "This long-term mission provided the scientific foundation that ultimately enabled the Paute River stabilization program. The work directly informed subsequent interventions including drop structures, bank protection works, and gravel mining restrictions. The approach of combining morphologic diagnosis with hydrodynamic analysis under observed extreme events set a benchmark for river basin management in Ecuador.",
+                technologies: [
+                    "Hydrodynamic modelling (depth-averaged finite element models)",
+                    "Morphodynamic modelling",
+                    "Flood event analysis and rating curve development",
+                    "Monitoring network design methodology"
+                ],
+                client: "European Union / CGPAUTE (Consejo de Gestión de Aguas del Río Paute)",
+                budget: "$[Redacted] million EUR/USD"
+            },
+            'p09': {
+                title: "Mazar Hydropower Generation Project",
+                imageIcon: "fas fa-bolt",
+                location: "Cuenca, Ecuador",
+                date: "2005-2006",
+                role: "Hydraulic Structures Coordinator - HIDROPAUTE S.A.",
+                description: "Served as Coordinator of Hydraulic Structures for the Mazar Hydropower Project, a flagship infrastructure development in Ecuador's national energy program during the mid-2000s.",
+                detailedDescription: "<strong>Project Scale:</strong><br>The Mazar project represented one of the largest hydropower investments in Ecuador at the time. The civil works of the Mazar project consisted mainly of the diversion tunnel (12 m diameter, 1.2 km length, 980 m³/s design flow), the dam (166 m height, CFRD concrete face rock fill dam), excess spillway (7500 m³/s peak flow), bottom outlet tunnel (390 m³/s), and the high/low pressure hydraulic system (160 MW generation). The total estimated budget for the project was $500 million USD.",
+                roleResponsibilities: [
+                    "<strong>Hydraulic Studies Coordination:</strong><br> I oversaw all hydraulic-related studies including reduced-scale physical hydraulic modelling, dam stability analysis, reservoir operation planning, flood routing assessment, intake and outlet structure hydraulics, spillway design verification, and sediment management strategy.",
+                    "<strong>Consortium Management:</strong><br>I served as technical liaison with the international Management Consortium comprising Leme (Brazil), Caminoca S.A. (Ecuador), Coyne et Bellier (France), and MN (Chile). Responsibilities included reviewing technical proposals, evaluating study results and design, coordinating inter-disciplinary interfaces, ensuring deliverables aligned with project requirements, periodic meetings and visits regarding the 1:60 reduced-scale physical model carried out by CEHPAR hydraulic laboratory at the State University of Parana, Curitiva (Brazil).",
+                    "<strong>Technical Coordination:</strong><br>I maintained close coordination with other Technical Coordinators responsible for Geologic-Geotechnical, Structural Engineering, and Electromechanical disciplines to ensure hydraulic system design was fully integrated with foundation conditions, structural capacity constraints, and operational requirements.",
+                    "<strong>La Josefina dam-breach:</strong><br>I revisited La Josefina landslide/flood event that occurred in 1993, improving the dam-breach model prediction.  It included carrying out further numerical simulations, calibrating from the initial dam-break hydrograph, tracking hydrodynamic flood propagation through the river network up to the arrival of the flood wave at the Amaluza reservoir. This was achieved by cross-referencing simulation outputs with empirical data of observed water levels, reservoir limnigraphs, gate operations, and Molino plant records.  These simulations and calibration helped improve estimations of the roughness coefficients of the Paute river, which were directly applied to refine hydraulic models and design for the Mazar project under construction.",
+                    "<strong>Matrama-Mazar road:</strong><br>I also supervised the construction of the Matrama-Mazar road, crucial component for the construction of the Mazar project, and administrated road environmental mitigation measures.",
+                ],
+                keyDeliverables: [
+                    "Comprehensive review of hydraulic analysis reports supporting dam design",
+                    "Reservoir operation procedures and emergency release protocols",
+                    "Flood risk assessment for the reservoir upstream and downstream areas",
+                    "Intake and outlet structure hydraulic specifications",
+                    "Spillway performance oversight of the hydraulic 1:60 reduced-scale physical modelling"
+                ],
+                impact: "The Mazar project became a landmark achievement in Ecuador's hydropower development program, contributing significantly to national energy security. The successful completion was attributable in part to the rigorous technical oversight during the design phase, particularly regarding the integration of hydraulic considerations with geotechnical and structural constraints.<br>The refined hydraulic estimations (roughness coefficients) from La Josefina disaster used in the Mazar Hydroelectric Project under construction, helped improve model reliability for flood scenarios and civil works safety. The study was published in Brazil in 2006, contributing to hydrodynamic modelling research on dam-break events and flood propagation",
+                technologies: [
+                    "CFRD (Concrete Face Rockfill Dam) analysis",
+                    "Reservoir flood routing modelling",
+                    "Hydraulic circuit and spillway analysis",
+                    "Hydraulic 1:60 reduced-scale physical model",
+                    "La Josefina dam-breach, hydrodynamic flood routing, and reservoir operation numerical simulations"
+                ],
+                client: "HIDROPAUTE S.A. (Compañía de Generación Hidroeléctrica Paute)",
+                budget: "$500 million USD (project total)"
+            },
+            'p10': {
+                title: "Santiago Hydropower Project - Ecological Discharge Regime Studies",
+                imageIcon: "fas fa-leaf",
+                location: "Cuenca, Ecuador",
+                date: "2013-2015",
+                role: "Hydraulics Specialist - ACOTECNIC Cía. Ltda.",
+                description: "I collaborated with comprehensive eco-hydraulic discharge regime studies for the Santiago Hydropower Project, which constitutes a landmark for renewable energy initiative, with potential generation capacity of up to 3,600 MW, developed jointly by Corporación Eléctrica del Ecuador (CELEC EP) and Comisión Federal de Electricidad (CFE) of Mexico.",
+                detailedDescription: "<strong>Project Significance:</strong><br>The Santiago project was designed to generate 3,600 MW through a dam 150 meters in height with a reservoir storage capacity of 1,500 Hm³ and a spillway designed for peak discharges up to 20,000 m³/s. A critical component of the Environmental Impact Studies was determining an ecological discharge regimen that would minimize environmental impacts while ensuring reliable power generation.<br><strong>Achievements:</strong><br>I conducted a comprehensive suite of studies including preliminary simulation of river flow profiles, calibration of hydraulic and eco-hydraulic models, analysis of natural river behaviour under existing conditions, suspended sediment transport modelling, processing of high-resolution DTM and bathymetric data to create digital terrain models (DTM), and granulometric estimation using advanced automated object detection. All work aimed at providing the technical basis for ecological flow determination while maintaining ecosystem functions.",
+                studyObjectives: [
+                    "<strong>a) Develop preliminary ecological discharge methodology:</strong><br>Establish a systematic approach for determining preliminary ecological discharge regimens based on eco-hydraulic requirements and local biological indicators, with the objective of alleviating adverse ecological effects within river reaches most influenced by hydropower operations.",
+                    "<strong>b) Describe native species habitat requirements:</strong><br>Characterize habitat requirements of viable native aquatic species using eco-hydraulic models as a function of hydraulic preferences (flow velocity distributions, depth ranges, substrate characteristics, residence time, and other relevant parameters) within reaches considered representative of natural conditions upstream of the proposed impoundment.",
+                    "<strong>c) Simulate ecological discharge regime:</strong><br>Develop simulation scenarios for maintaining viable habitats in relation to planned hydropower operations—balancing power generation requirements with ecological flow needs across seasonal variations and different operational modes.",
+                    "<strong>d) Recommend operation criteria:</strong><br>Formulate specific operational recommendations to mitigate ecological effects within the study reach, thereby supporting conservation and maintenance of ecosystems, biodiversity, and water quality downstream of the influence area from both the hydropower project and reservoir.",
+                    "<strong>e) Develop monitoring methodology:</strong><br>Create a framework for strengthening modelling capabilities through adaptive management—enabling adjustment and refinement of the preliminary ecological regime as monitoring data accumulates."
+                ],
+                studyApproach: [
+					"<strong>Data Integration:</strong> Combined LIDAR surveys from CELEC and SIGTIERRAS with field bathymetry taken every 50 m along the river axis to produce a high-resolution DTM-total (2 m resolution) that integrates all available topographic and bathymetric data.",
+					"<strong>Field Measurements:</strong> Collected, processed and analysed discharge gauging campaigns in June 2013–July 2014, bathymetric cross-sections every 50 m along the river axis, and flow profiles measured at key sections.",
+					"<strong>Model Calibration & Validation:</strong> Calibrated hydrodynamic 1D (HEC-RAS, RIMA) and 2D (BASEMENT, IBER) models against measured flow profiles, velocity distributions, and sediment transport data from multiple gauging campaigns at stations Santiago Eje B, Santiago DJ Coangos, Coangos AJ Santiago, Namangoza AJ Zamora, and Zamora AJ Zamora.",
+					"<strong>Eco-hydraulics:</strong> Once the hydraulic model RIMA was calibrated, I automatically generated accurate rating-curves for the eco-hydraulic model to describe the aquatic species eco-habitats for a wide range of river flow conditions (from droughts to floods).  It hence enabled the evaluation of ecological regime changes with flow as a consequence of different dam operation and hydropower generation scenarios.",
+					"<strong>Sediment Analysis:</strong> Applied BASEGRAIN for automatic object detection of bed material (gravel/stones) and RIMA to compute granulometric distributions, representative particle sizes, and histograms for both rivers.  This was essential for the correct description of substrate conditions, and suspended sediment transport modelling stablished the relationship between solid vs liquid discharges, both key components for ecological evaluations.",
+                ],
+                methodologies: [
+                    "Eco-hydraulic modelling coupling hydraulic conditions with biological indicator response curves",
+                    "Habitat Suitability Index (HSI) approaches adapted to tropical river contexts",
+                    "Operational scenario simulation using reservoir operation models",
+                    "Participatory approach incorporating input from fisheries specialists, ecologists, and local stakeholders"
+                ],
+                deliverables: [
+                    "Eco-hydraulic modelling report documenting methodology and results",
+                    "Preliminary ecological discharge regime recommendations for different operational periods",
+                    "Operational criteria document with specific release guidelines for mitigating ecological effects",
+                    "Monitoring program design incorporating adaptive management framework"
+                ],
+                impact: "This project represented one of Ecuador's most ambitious attempts to reconcile large-scale hydropower development with environmental conservation. The methodology developed contributed to establishing a precedent for integrating ecological considerations into hydropower planning in the region.",
+                technologies: [
+					"Hydraulic models 1D (HEC-RAS), 2D (BASEMENT, IBER) for hydrodynamic analysis of rivers",
+					"Propietary hydraulic models (RIMA) for hydraulic and granulometric analysis, and (RFMFEM) for detailed lateral distribution river flow",
+					"Geoprocessing for DTM and scientific visualization software (QGIS)",
+					"Granulometric model through object detection algorithms (BASEGRAIN) and automatic classification and histogram generation (RIMA)",
+ 					"Eco-hydraulic model (RHYHABSIM Jowett Consulting) to describe species habitat suitability analysis",
+                    "Biological indicator assessment methods",
+                ],
+                client: "CFE (Comisión Federal de Electricidad, Mexico) / CELEC EP (Corporación Eléctrica del Ecuador) ",
+                budget: "$2 billion USD (project total)"
+            },
+            'p11': {
+                title: "Inter-basin Water Resources Management - Chongón-Sube y Baja System",
+                imageIcon: "fas fa-water",
+                location: "Santa Elena, Ecuador",
+                date: "2012-2013",
+                role: "Hydraulics Specialist - ACOTECNIC Cía. Ltda.",
+                description: "Conveyance of water from artificial Chongon reservoir to San Vicente dam. Designed 10 m height weir, geo-membrane lined channel, new pumping station and pipelines. Increased capacity with additional discharge of 4.6 m³/s diverted from Bejuco stream. Total investment ~USD 40 million.",
+                detailedDescription: "<strong>Project Context:</strong><br>The inter-basin project aimed to convey water from the artificial Chongon reservoir to the San Vicente dam, increasing the capacity of the existing pumping station and conveyance canal towards the Bejuco natural stream. Through the design of a 10 m height weir, the additional water discharge of 4.6 m³/s is diverted from the Bejuco stream through a geo-membrane lined channel to the artificial Leoncito reservoir (0.5 Hm³), which is formed by the design and construction of two new dams.",
+                studyComponents: [
+                    "<strong>1) Weir Design:</strong><br>Design of 10 m height weir for diversion structure in the Bejuco stream.",
+                    "<strong>2) Channel Design:</strong><br>Geo-membrane lined channel to convey water from Bejuco stream to Leoncito reservoir (0.5 Hm³).",
+                    "<strong>3) Pumping Station & Pipelines:</strong><br>New pumping station and pressure/gravity pipelines designed to convey water from Leoncito reservoir to Camarona natural stream, which eventually feeds the San Vicente dam and reservoir.",
+                    "<strong>4) Hydraulic Optimization:</strong><br>Optimized hydraulic performance of existing infrastructure through numerical modelling and design improvements."
+                ],
+                methodologies: [
+                    "Inter-basin transfer system design",
+                    "Weir and channel hydraulic optimization",
+                    "Pumping station sizing and pipeline network analysis"
+                ],
+                deliverables: [
+                    "Comprehensive inter-basin water management plan",
+                    "Detailed engineering designs for weir, channels, and pumping stations",
+                    "Hydraulic performance optimization report",
+                    "Construction specifications and contract documents"
+                ],
+                impact: "The project improved regional water security in a context of seasonal stress. The technical solution guaranteed operational continuity, hydraulic efficiency, and environmental sustainability in an integrated water resources management scheme.",
+                technologies: [
+                    "Hydraulic design software",
+                    "Pumping station modelling tools",
+                    "Pipeline network analysis platforms"
+                ],
+                client: "SENAGUA (Secretaría Nacional del Agua) DHG (Demarcación Hidrográfica del Guayas), Guayaquil-Ecuador",
+                budget: "$40 million USD"
+            },
+            'p12': {
+                title: "Expert Supervision Consultancy - Monjas River Stabilization",
+                imageIcon: "fas fa-mountain",
+                location: "Quito, Ecuador",
+                date: "2012",
+                role: "Expert in Fluvial Hydraulics & River Morphology - EPMAPS",
+                description: "Conceptual analysis of erosion and morphologic problems within the study reach. Appraised studies by Tecnosuelos Cia. Ltda. for pre-feasibility and feasibility studies for slopes and bed stabilization structures. Elaborated recommendations for definitive design stage and scientific dissemination of alternatives.",
+                detailedDescription: "<strong>Project Context:</strong><br>The objective was to conceptually analyze erosion and morphologic problems within the study reach of the Monjas River. The project involved appraising studies carried out by the Consultancy Company Tecnosuelos Cia. Ltda. for pre-feasibility and feasibility studies for slopes and bed stabilization structures and actions.",
+                studyComponents: [
+                    "<strong>1) Morphologic Analysis:</strong><br>Conceptual analysis of erosion and morphologic problems within the study reach, identifying key instability mechanisms and contributing factors.",
+                    "<strong>2) Study Appraisal:</strong><br>Evaluation of studies carried out by Tecnosuelos Cia. Ltda., with special emphasis to engineering stabilization structures proposed to stabilize Monjas River's slopes and bed.",
+                    "<strong>3) Design Recommendations:</strong><br>Elaborated recommendations to be considered for the Definitive Design Stage of the proposed solutions to be carried out by Tecnosuelos.",
+                    "<strong>4) Scientific Dissemination:</strong><br>Scientific dissemination of possible alternatives for bed and slope stabilization alternatives in natural mountain rivers through a technical presentation and bibliographic support aimed at technical staff of EPMAPS."
+                ],
+                methodologies: [
+                    "Morphologic problem analysis",
+                    "Engineering structure appraisal",
+                    "Definitive design recommendations",
+                    "Technical presentations and bibliographic support"
+                ],
+                deliverables: [
+                    "Morphologic analysis report",
+                    "Study appraisal document with engineering recommendations",
+                    "Definitive design stage recommendations",
+                    "Technical presentation materials for EPMAPS staff"
+                ],
+                impact: "The project provided critical technical guidance for the Monjas River stabilization program, ensuring that proposed solutions were scientifically sound and technically feasible. The scientific dissemination helped build institutional capacity within EPMAPS.",
+                technologies: [
+                    "Morphologic analysis tools",
+                    "Engineering structure evaluation methods",
+                    "Technical presentation platforms"
+                ],
+                client: "EPMAPS (Empresa Pública Metropolitana de Agua Potable y Saneamiento), Quito-Ecuador",
+                budget: "$[Redacted]"
+            },
+            'p13': {
+                title: "Stormwater and Sewerage System Master Plan - Santo Domingo",
+                imageIcon: "fas fa-industry",
+                location: "Santo Domingo, Ecuador",
+                date: "2013-2015",
+                role: "Project's Director - ACOTECNIC Cía. Ltda.",
+                description: "Drinking water supply and sewage system extension for ~600,000 inhabitants. Developed topographic, bathymetric, hydrological, hydraulic, geotechnical, and water quality studies. Pre-feasibility design of main storm culvert system, derivation structures, and sewage treatment plant with 25-year life cycle. Total budget ~USD 100 million.",
+                detailedDescription: "<strong>Project Context:</strong><br>The general objective was to improve living and sanitation standards for the inhabitants in the area influenced by the project, particularly regarding hygienic and sanitary conditions, water quality of the rivers and ecosystems, and the design of the first waste water treatment plant.",
+                studyComponents: [
+                    "<strong>1) Topographic & Bathymetric Studies:</strong><br>Comprehensive topographic and bathymetric surveys to establish baseline terrain and riverbed characteristics for system design.",
+                    "<strong>2) Hydrological Analysis:</strong><br>Determination of rainfall intensity-duration-frequency relationships; runoff coefficient estimation based on land use characteristics; hydrograph routing to quantify design flows at critical locations.",
+                    "<strong>3) Hydraulic Design:</strong><br>Pre-feasibility design of main storm culvert system, derivation structures, stormwater and sewerage system, and sewage treatment plant for Santo Domingo City and expansion areas.",
+                    "<strong>4) Geotechnical & Water Quality Studies:</strong><br>Geotechnical analysis of soil conditions and water quality assessments to inform structural design and environmental compliance."
+                ],
+                methodologies: [
+                    "Multi-disciplinary study integration",
+                    "Pre-feasibility design methodology",
+                    "Hydraulic system optimization"
+                ],
+                deliverables: [
+                    "Comprehensive topographic, bathymetric, hydrological, hydraulic, geotechnical, and water quality studies",
+                    "Pre-feasibility design of main storm culvert system",
+                    "Derivation structures design specifications",
+                    "Stormwater and sewerage system master plan",
+                    "Sewage treatment plant pre-feasibility design"
+                ],
+                impact: "The technical solution significantly improved public health and urban environmental quality in a project valued at ~USD 100 million. Established foundations for controlled expansion and integrated urban water cycle management.",
+                technologies: [
+                    "Topographic survey equipment",
+                    "Hydraulic modelling software",
+                    "Geotechnical analysis tools"
+                ],
+                client: "HANSOL EME (Korea) / GAD (Gobierno Autónomo Descentralizado) Municipal de Santo Domingo, Ecuador",
+                budget: "$100 million USD"
+            },
+            'p14': {
+                title: "Revision Design of Zhumir Drop Structure - Paute River",
+                imageIcon: "fas fa-water",
+                location: "Cuenca, Ecuador",
+                date: "2014-2015",
+                role: "Director-Consultant in Fluvial Hydraulics - SENAGUA",
+                description: "Evaluation and follow-up of morphological evolution of the Paute River bed, seriously affected by gravel mining activities. Established new equilibrium profile within study reach. Reviewed design of Zhumir drop structure aimed to control bed erosion and complete stabilization of the Paute River.",
+                detailedDescription: "<strong>Project Context:</strong><br>The general objective was to carry out the evaluation and follow-up of the morphological evolution of the Paute River bed, concerning current conditions seriously affected by gravel mining activities in the river. The project aimed to establish the new equilibrium profile of the Paute River bed within the study reach.",
+                studyComponents: [
+                    "<strong>1) Morphological Evolution Assessment:</strong><br>Evaluation and follow-up of morphological evolution of the Paute River bed, analyzing impacts from gravel mining activities on channel stability.",
+                    "<strong>2) Equilibrium Profile Establishment:</strong><br>Determination of new equilibrium profile within study reach, accounting for current conditions and future operational requirements.",
+                    "<strong>3) Drop Structure Design Review:</strong><br>Review design of Zhumir drop structure aimed to control bed erosion and complete stabilization of the Paute River. Included analysis of structural adequacy and operational performance under varying flow conditions."
+                ],
+                methodologies: [
+                    "Morphological evolution monitoring",
+                    "Equilibrium profile determination",
+                    "Drop structure design review"
+                ],
+                deliverables: [
+                    "Morphological evolution assessment report",
+                    "New equilibrium profile specifications",
+                    "Zhumir drop structure design recommendations",
+                    "Operational and maintenance guidelines"
+                ],
+                impact: "The intervention preserved fluvial functionality and reduced structural vulnerability in a critical hydrologic system. Aligned with regional master plan and sustainable river engineering standards.",
+                technologies: [
+                    "Morphological monitoring tools",
+                    "Hydraulic design software",
+                    "Structural analysis platforms"
+                ],
+                client: "SENAGUA (Secretaría Nacional del Agua) DHS (Demarcación Hidrográfica del Santiago), Cuenca-Ecuador",
+                budget: "$[Redacted]"
+            },
+            'p15': {
+                title: "Final Studies for Macara-Catamayo Highway - Jorupe River",
+                imageIcon: "fas fa-road",
+                location: "Loja, Ecuador",
+                date: "2012",
+                role: "Consultant Specialist in Fluvial Hydraulics & River Morphology - ICA / LEON & GODOY",
+                description: "Preliminary technical appraisal of Jorupe River at Sabiango-Macará highway as part of project supervision for final studies of rectification and improvement of 167 km long highway. Analyzed morphology problems, visited affected reach between chainage 8+000 to 20+000 (12 km). Identified braided river conditions with torrential hydrology and erodible banks.",
+                detailedDescription: "<strong>Project Context:</strong><br>The project involved preliminary technical appraisal of Jorupe River at the Sabiango-Macará highway as part of the project supervision of final studies for the rectification and improvement of the Macara-Catamayo highway (167 km long) carried out by the Association ICA – LEON & GODOY – INDETEC for the Minister of Transport and Public Works.",
+                studyComponents: [
+                    "<strong>1) Morphology Problem Analysis:</strong><br>Conceptual analysis of morphology problems of the Jorupe River, identifying key instability mechanisms affecting highway infrastructure.",
+                    "<strong>2) Field Visit & Assessment:</strong><br>Technical visit to affected reach of highway between chainage 8+000 to 20+000 (12 km), conducting on-site observations and measurements.",
+                    "<strong>3) Hydraulic, Hydrologic, Geotechnical & Morphological Characteristics:</strong><br>Preliminary technical appraisal determined that this river has typical conditions of a braided river formed in high slope mountains with torrential hydrology, erodible banks, and considerable bed sediment transport during high floods."
+                ],
+                methodologies: [
+                    "Field visit and on-site assessment",
+                    "Morphology problem analysis",
+                    "Multi-disciplinary technical appraisal"
+                ],
+                deliverables: [
+                    "Preliminary technical appraisal report",
+                    "Morphology problem analysis document",
+                    "Recommendations for highway stability studies",
+                    "Field visit findings and observations"
+                ],
+                impact: "The conclusions and recommendations provided critical guidance for the highway improvement studies, ensuring that fluvial engineering considerations were properly integrated into the design process.",
+                technologies: [
+                    "Field assessment tools",
+                    "Morphology analysis methods",
+                    "Multi-disciplinary appraisal frameworks"
+                ],
+                client: "Asoc. ICA – LEON & GODOY – INDETEC / Subsecretaría de la Regional Siete del Ministerio de Transporte y Obras Públicas, Loja - Ecuador",
+                budget: "$[Redacted]"
+            },
+            'p16': {
+                title: "DAUVIN Inter-basin Water Resources Management - Daule & Vinces rivers",
+                imageIcon: "fas fa-water",
+                location: "Guayas/Los Ríos, Ecuador",
+                date: "02/2010 - 08/2011",
+                role: "Hydraulics Specialist - ACOTECNIC Cía. Ltda.",
+                description: "Optimized water management across 215,000 Ha in the Guayas and Los Ríos provinces. Conceived after complex fluvial network modelling and design of a water intake and inflatable regulating structures to improve seasonal availability for irrigation, navigation, and environmental conservation under a ~USD 170 million budget.",
+                detailedDescription: "<strong>Project Context:</strong><br>The general objective of this multi-purpose project is to improve water availability for irrigation, agriculture, navigation, recreation, fish diversity, environment, salinity intrusion, drinking water security, etc., during dry seasons. It aims at achieving efficient water resources management of around 215,000 Ha in the provinces of Guayas and Los Ríos expanding the agricultural frontier between the Daule, Vinces, Pueblo Viejo and Colorado rivers in the Guayas River delta area.",
+                studyComponents: [
+                    "<strong>1) Inter-basin Diversion System:</strong><br>Attained via the Daule River diversion system of 96 m³/s of water during dry seasons. Includes a 1.3 km channeling, a closure structure raising the water level, and a regulation structure maintaining flow at an elevation of 16 m.s.n.m., storing over 100 million m³ within the main channel.",
+                    "<strong>2) Conveyance Network:</strong><br>Water conducted through a 55 km long lined canal to the Macul, Vinces, Nuevo, Pueblo Viejo and Colorado rivers. Includes design of artificial channel systems and conveyance improvement of natural channels for flow distribution throughout the project area.",
+                    "<strong>3) Inflatable Structures Design:</strong><br>Incorporates 6 inflatable structures to regulate flow during dry seasons while allowing free transport of water and sediment during rainy seasons, minimizing morphological impact on the river network."
+                ],
+                methodologies: [
+                    "<strong>Numerical modelling:</strong> I carefully studied the complex natural fluvial network (Daule & Vinces river basins) developing a large 1D HEC-RAS model, calibrated with actual data including flow gaugings of many junctions and bifurcations, along more than 600 km tributaries.  It was performed for two phases: in natural conditions and during the operation of the inflatable structures system.",
+                    "<strong>Physical & 2D numerical modelling:</strong> I perfomed the oversight of the reduced-scale physical model (by EPN) and also carried out a depth-averaged 2D numerical modelling (IBER) of the derivation channel and main flow structure in the Daule river in order to improve its design",
+                    "<strong>Three-phase project scope:</strong> The DAUVIN Project was accomplished in three phases: Basic Studies, Feasibility Studies, and Definitive Designs"
+                ],
+                deliverables: [
+                    "Hydraulic master plan for Daule-Vinces inter-basin management",
+                    "Structural designs for channels, diversion and regulation systems",
+                    "Inflatable structures and mechanical components design specifications",
+                    "Fluvial network modelling outputs and flow distribution charts"
+                ],
+                impact: "Enhanced regional water security and agricultural expansion while maintaining morphological stability through adaptive operational flexibility. Served as a benchmark for inter-basin management in Ecuador's delta region, ensuring sustainable resource allocation across multiple sectors.",
+                technologies: [
+                    "IBER (2D numerical modelling)",
+                    "Physical reduced-scale modelling",
+                    "GIS/CAD integration",
+                    "Hydrological analysis tools"
+                ],
+                client: "SENAGUA (Secretaría Nacional del Agua) DHS (Demarcación Hidrográfica del Guayas), Guayaquil-Ecuador",
+                budget: "$170 million USD"
+            }        
+		};
+
+        // Open project view when a card is clicked
+        function openProjectView(event, projectId) {
+            event.preventDefault();
+            const details = projectDetails[projectId];
+            
+            if (!details) return;
+            
+            // Build the full page content HTML
+            const htmlContent = `
+                <div class="view-image-section">
+                    <div class="view-image">
+                        <!--i class="fas ${details.imageIcon}"--></i>
+                    </div>
+                    <h2 style="font-family: 'Montserrat', sans-serif; color: var(--primary-color); margin-top: 1.5rem;">${details.title}</h2>
+                </div>
+
+                <div class="view-details-section">
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-user-tag"></i> Project Role</h4>
+                        <p>${details.role} - ${details.location}</p>
+                    </div>
+
+                    <div class="view-detail-block">
+                        <h4><i class="far fa-calendar-alt"></i> Date</h4>
+                        <p>${details.date}</p>
+                    </div>
+
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-info-circle"></i> Description</h4>
+                        <p>${details.description}</p>
+                    </div>
+
+                    ${details.detailedDescription ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-book-open"></i> Detailed Description</h4>
+                        <p style="white-space: pre-wrap;">${details.detailedDescription}</p>
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.studyObjectives) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-tasks"></i> Study Objectives</h4>
+                        ${details.studyObjectives.map(objective => `<p style="margin-bottom: 0.75rem; white-space: pre-wrap;">${objective}</p>`).join('')}
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.studyReach) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-map"></i> Study Reach</h4>
+                        ${details.studyReach.map(reach => `<p style="margin-bottom: 0.75rem; white-space: pre-wrap;">${reach}</p>`).join('')}
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.studyComponents) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-tasks"></i> Study Components</h4>
+                        ${details.studyComponents.map(component => `<p style="margin-bottom: 0.75rem; white-space: pre-wrap;">${component}</p>`).join('')}
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.studyProgram) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-tasks"></i> Study Program</h4>
+                        ${details.studyProgram.map(component => `<p style="margin-bottom: 0.75rem; white-space: pre-wrap;">${component}</p>`).join('')}
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.phases) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-list-ol"></i> Project Phases</h4>
+                        ${details.phases.map(phase => `<p style="margin-bottom: 0.75rem; white-space: pre-wrap;">${phase}</p>`).join('')}
+                    </div>
+                    ` : ''}
+
+                    ${details.methodology ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-cog"></i> Methodology</h4>
+                        <p style="white-space: pre-wrap;">${details.methodology}</p>
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.methodologies) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-cogs"></i> Methodologies Used</h4>
+                        ${details.methodologies.map(method => `<p style="margin-bottom: 0.75rem;">${method}</p>`).join('')}
+                    </div>
+                    ` : ''}
+		
+                    ${Array.isArray(details.studyActivities) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-tasks"></i> Study Activities</h4>
+                        ${details.studyActivities.map(activity => `<p style="margin-bottom: 0.75rem; white-space: pre-wrap;">${activity}</p>`).join('')}
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.studyApproach) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-tasks"></i> Study Approach</h4>
+                        ${details.studyApproach.map(approach => `<p style="margin-bottom: 0.75rem; white-space: pre-wrap;">${approach}</p>`).join('')}
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.roleResponsibilities) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-tasks"></i> Role Responsibilities</h4>
+                        ${details.roleResponsibilities.map(responsibility => `<p style="margin-bottom: 0.75rem; white-space: pre-wrap;">${responsibility}</p>`).join('')}
+                    </div>
+                    ` : ''}
+
+					${Array.isArray(details.keyActivities) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-tasks"></i> Key Activities</h4>
+                        <ul>${details.keyActivities.map(item => `<li style="margin-bottom: 0.5rem;">${item}</li>`).join('')}</ul>
+                    </div>
+                    ` : ''}
+					
+                    ${Array.isArray(details.keyFindings) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-lightbulb"></i> Key Findings</h4>
+                        <ul>${details.keyFindings.map(item => `<li style="margin-bottom: 0.5rem;">${item}</li>`).join('')}</ul>
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.recommendations) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-lightbulb"></i> Recommendations</h4>
+                        <ul>${details.recommendations.map(item => `<li style="margin-bottom: 0.5rem;">${item}</li>`).join('')}</ul>
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.deliverables) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-clipboard-check"></i> Deliverables</h4>
+                        <ul>${details.deliverables.map(item => `<li style="margin-bottom: 0.5rem;">${item}</li>`).join('')}</ul>
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.keyDeliverables) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-clipboard-check"></i> Key Deliverables</h4>
+                        <ul>${details.keyDeliverables.map(deliverable => `<li style="margin-bottom: 0.5rem;">${deliverable}</li>`).join('')}</ul>
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.technicalAssistanceMissions) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-tasks"></i> Technical Assistance Missions</h4>
+                        ${details.technicalAssistanceMissions.map(mission => `<p style="margin-bottom: 0.75rem; white-space: pre-wrap;">${mission}</p>`).join('')}
+                    </div>
+                    ` : ''}
+
+                    ${details.impact ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-star"></i> Impact & Legacy</h4>
+                        <p style="white-space: pre-wrap;">${details.impact}</p>
+                    </div>
+                    ` : ''}
+
+                    ${Array.isArray(details.technologies) ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-laptop-code"></i> Technologies & Tools</h4>
+                        <ul>${details.technologies.map(item => `<li style="margin-bottom: 0.5rem;">${item}</li>`).join('')}</ul>
+                    </div>
+                    ` : ''}
+
+                    ${details.client ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-building"></i> Client(s)</h4>
+                        <p>${details.client}</p>
+                    </div>
+                    ` : ''}
+
+                    ${details.budget ? `
+                    <div class="view-detail-block">
+                        <h4><i class="fas fa-coins"></i> Budget / Investment</h4>
+                        <p>${details.budget}</p>
+                    </div>
+                    ` : ''}
+                </div>
+            `;
+
+            document.getElementById('modalDescription').innerHTML = htmlContent;
+            
+            // Show the project view
+            //const modal = document.getElementById('projectView');
+            //modal.classList.add('active');
+            //document.body.style.overflow = 'hidden';
+        }
+    </script>
+</body>
+</html>
