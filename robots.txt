@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jbabril.github.io/borisabril/sitemap.xml
